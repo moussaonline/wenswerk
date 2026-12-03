@@ -1,0 +1,842 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wenswerk — Eindejaarsteksten, klaar om te versturen</title>
+  <meta name="description" content="Een compleet pakket eindejaars- en nieuwjaarsteksten voor lokale ondernemers. WhatsApp, e-mail, social media en een reviewverzoek. Jij vult je naam in en verstuurt. €37 per branche.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect fill='%231C3D32' width='64' height='64' rx='10'/><text x='50%' y='56%' text-anchor='middle' fill='%23D4B48A' font-size='36' font-family='Georgia'>W</text></svg>">
+  <style>
+    @font-face {
+      font-family: "Fraunces";
+      src: url("fonts/Fraunces-Variable.ttf") format("truetype");
+      font-weight: 100 900;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Fraunces";
+      src: url("fonts/Fraunces-Italic-Variable.ttf") format("truetype");
+      font-weight: 100 900;
+      font-style: italic;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Newsreader";
+      src: url("fonts/Newsreader-Variable.ttf") format("truetype");
+      font-weight: 200 800;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Newsreader";
+      src: url("fonts/Newsreader-Italic-Variable.ttf") format("truetype");
+      font-weight: 200 800;
+      font-style: italic;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Geist";
+      src: url("fonts/Geist-Variable.ttf") format("truetype");
+      font-weight: 100 900;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    :root {
+      --paper: #F3EEE4;
+      --paper-2: #E8E0D2;
+      --sheet: #FBF8F2;
+      --ink: #1A1814;
+      --ink-soft: #4F4A41;
+      --muted: #7A7468;
+      --green: #1C3D32;
+      --green-mid: #2A5A4A;
+      --green-deep: #10261F;
+      --copper: #A97848;
+      --copper-light: #D4B48A;
+      --rule: #D6CDBD;
+      --draft: #8C3A2A;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Newsreader", "Times New Roman", serif;
+      font-size: 1.125rem;
+      line-height: 1.6;
+      font-optical-sizing: auto;
+    }
+    img { max-width: 100%; }
+    a { color: var(--green); }
+    button, .btn { font-family: "Geist", system-ui, sans-serif; }
+
+    .draft-banner {
+      background: var(--green-deep);
+      color: var(--paper);
+      font-family: "Geist", system-ui, sans-serif;
+      font-size: 0.8rem;
+      letter-spacing: 0.02em;
+      text-align: center;
+      padding: 0.7rem 1.2rem;
+    }
+    .draft-banner strong { color: var(--copper-light); font-weight: 600; }
+
+    .wrap {
+      width: min(1120px, calc(100% - 2.5rem));
+      margin-inline: auto;
+    }
+
+    header.nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1.15rem 0 1rem;
+      border-bottom: 1px solid var(--rule);
+    }
+    .logo {
+      font-family: "Fraunces", Georgia, serif;
+      font-weight: 560;
+      font-size: 1.45rem;
+      color: var(--green);
+      text-decoration: none;
+      letter-spacing: -0.02em;
+      display: flex;
+      align-items: baseline;
+      gap: 0.45rem;
+    }
+    .logo span {
+      font-family: "Geist", sans-serif;
+      font-size: 0.68rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--copper);
+    }
+    nav ul {
+      display: flex;
+      gap: 1.4rem;
+      list-style: none;
+      font-family: "Geist", sans-serif;
+      font-size: 0.84rem;
+      font-weight: 500;
+    }
+    nav a { color: var(--ink-soft); text-decoration: none; }
+    nav a:hover { color: var(--green); }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 3.5rem;
+      align-items: center;
+      padding: 4.2rem 0 4.5rem;
+    }
+    .eyebrow {
+      font-family: "Geist", sans-serif;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--copper);
+      margin-bottom: 1rem;
+    }
+    h1 {
+      font-family: "Fraunces", Georgia, serif;
+      font-weight: 520;
+      font-size: clamp(2.4rem, 4.6vw, 3.85rem);
+      letter-spacing: -0.035em;
+      line-height: 1.08;
+      color: var(--green-deep);
+      margin-bottom: 1.2rem;
+    }
+    h1 em {
+      font-style: italic;
+      font-weight: 480;
+      color: var(--green-mid);
+    }
+    .lede {
+      font-size: 1.22rem;
+      color: var(--ink-soft);
+      max-width: 36rem;
+      margin-bottom: 1.8rem;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+      margin-bottom: 1.3rem;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      text-decoration: none;
+      border: 1px solid transparent;
+      border-radius: 999px;
+      padding: 0.85rem 1.35rem;
+      font-size: 0.92rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .btn-primary {
+      background: var(--green);
+      color: var(--sheet);
+    }
+    .btn-primary:hover { background: var(--green-deep); }
+    .btn-secondary {
+      background: transparent;
+      color: var(--green);
+      border-color: #b9c4bb;
+    }
+    .btn-secondary:hover { border-color: var(--green); background: #e7ebe4; }
+    .micro {
+      font-family: "Geist", sans-serif;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .phone {
+      justify-self: end;
+      width: min(320px, 100%);
+      background: var(--green-deep);
+      border-radius: 2rem;
+      padding: 0.7rem;
+      box-shadow: 0 24px 50px rgba(16, 38, 31, 0.18);
+    }
+    .phone-screen {
+      background: #efe8dc;
+      border-radius: 1.45rem;
+      overflow: hidden;
+      min-height: 420px;
+    }
+    .phone-bar {
+      background: var(--green);
+      color: #f4efe6;
+      padding: 0.95rem 1rem 0.75rem;
+      font-family: "Geist", sans-serif;
+    }
+    .phone-bar small {
+      display: block;
+      font-size: 0.68rem;
+      opacity: 0.7;
+      font-weight: 500;
+    }
+    .phone-bar strong {
+      font-size: 0.92rem;
+      font-weight: 600;
+    }
+    .bubble-wrap { padding: 1.1rem 0.9rem 1.3rem; }
+    .bubble {
+      background: #fff;
+      border-radius: 1.05rem 1.05rem 1.05rem 0.25rem;
+      padding: 0.95rem 1rem;
+      font-size: 0.95rem;
+      line-height: 1.5;
+      color: var(--ink);
+      box-shadow: 0 1px 0 rgba(26,24,20,0.04);
+    }
+    .bubble p + p { margin-top: 0.7rem; }
+    .bubble .time {
+      display: block;
+      margin-top: 0.7rem;
+      font-family: "Geist", sans-serif;
+      font-size: 0.68rem;
+      color: var(--muted);
+      text-align: right;
+    }
+
+    .trust-row {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1px;
+      background: var(--rule);
+      border-top: 1px solid var(--rule);
+      border-bottom: 1px solid var(--rule);
+    }
+    .trust-row div {
+      background: var(--paper);
+      padding: 1.15rem 1.2rem;
+      font-family: "Geist", sans-serif;
+      font-size: 0.82rem;
+      color: var(--ink-soft);
+    }
+    .trust-row strong {
+      display: block;
+      font-family: "Fraunces", Georgia, serif;
+      font-size: 1.15rem;
+      font-weight: 560;
+      color: var(--green);
+      margin-bottom: 0.15rem;
+    }
+
+    section { padding: 4.4rem 0; }
+    h2 {
+      font-family: "Fraunces", Georgia, serif;
+      font-weight: 520;
+      font-size: clamp(1.85rem, 3vw, 2.55rem);
+      letter-spacing: -0.03em;
+      line-height: 1.15;
+      color: var(--green-deep);
+      margin-bottom: 0.9rem;
+    }
+    .section-intro {
+      max-width: 38rem;
+      color: var(--ink-soft);
+      margin-bottom: 2.2rem;
+    }
+
+    .split {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      align-items: start;
+    }
+    .problem-list {
+      list-style: none;
+      display: grid;
+      gap: 1rem;
+    }
+    .problem-list li {
+      background: var(--sheet);
+      border: 1px solid var(--rule);
+      border-radius: 1rem;
+      padding: 1rem 1.15rem;
+    }
+    .problem-list h3 {
+      font-family: "Geist", sans-serif;
+      font-size: 0.92rem;
+      font-weight: 650;
+      margin-bottom: 0.25rem;
+    }
+    .problem-list p { color: var(--ink-soft); font-size: 1.05rem; }
+
+    .contents {
+      background: var(--green-deep);
+      color: #E9E3D6;
+    }
+    .contents h2 { color: #F6F1E8; }
+    .contents .section-intro { color: #C9C3B6; }
+    .grid-9 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.9rem;
+    }
+    .item {
+      background: rgba(251, 248, 242, 0.06);
+      border: 1px solid rgba(212, 180, 138, 0.22);
+      border-radius: 1rem;
+      padding: 1.15rem 1.15rem 1.2rem;
+    }
+    .item .num {
+      font-family: "Geist", sans-serif;
+      font-size: 0.7rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--copper-light);
+      display: block;
+      margin-bottom: 0.4rem;
+    }
+    .item h3 {
+      font-family: "Fraunces", Georgia, serif;
+      font-weight: 500;
+      font-size: 1.2rem;
+      color: #F6F1E8;
+      margin-bottom: 0.35rem;
+    }
+    .item p { color: #C9C3B6; font-size: 1.02rem; }
+
+    .example-block {
+      background: var(--sheet);
+      border: 1px solid var(--rule);
+      border-radius: 1.3rem;
+      padding: 1.6rem 1.7rem;
+    }
+    .example-block .label {
+      font-family: "Geist", sans-serif;
+      font-size: 0.72rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--copper);
+      margin-bottom: 0.7rem;
+    }
+    .example-block h3 {
+      font-family: "Fraunces", Georgia, serif;
+      font-size: 1.45rem;
+      font-weight: 520;
+      margin-bottom: 0.9rem;
+    }
+    .example-block blockquote {
+      border-left: 2px solid var(--copper-light);
+      padding-left: 1rem;
+      color: var(--ink);
+      font-size: 1.12rem;
+      line-height: 1.65;
+    }
+    .example-block .note {
+      margin-top: 1rem;
+      font-family: "Geist", sans-serif;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    .branches {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0.75rem;
+    }
+    .branch {
+      background: var(--sheet);
+      border: 1px solid var(--rule);
+      border-radius: 0.9rem;
+      padding: 1.05rem 1rem;
+      font-family: "Geist", sans-serif;
+      font-size: 0.92rem;
+      font-weight: 550;
+      color: var(--green);
+      text-decoration: none;
+      display: block;
+    }
+    a.branch:hover { border-color: var(--green); background: #f4f1ea; }
+    .branch span {
+      display: block;
+      font-weight: 400;
+      color: var(--muted);
+      font-size: 0.78rem;
+      margin-top: 0.2rem;
+    }
+
+    .pricing {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 1rem;
+    }
+    .price-card {
+      background: var(--sheet);
+      border: 1px solid var(--rule);
+      border-radius: 1.4rem;
+      padding: 1.8rem 1.8rem 1.7rem;
+    }
+    .price-card.featured {
+      background: var(--green);
+      color: #F4EFE6;
+      border-color: var(--green);
+    }
+    .price-card .kicker {
+      font-family: "Geist", sans-serif;
+      font-size: 0.75rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--copper);
+      margin-bottom: 0.6rem;
+    }
+    .price-card.featured .kicker { color: var(--copper-light); }
+    .price-card h3 {
+      font-family: "Fraunces", Georgia, serif;
+      font-size: 1.7rem;
+      font-weight: 520;
+      margin-bottom: 0.4rem;
+    }
+    .amount {
+      font-family: "Fraunces", Georgia, serif;
+      font-size: 3.1rem;
+      letter-spacing: -0.04em;
+      line-height: 1;
+      margin: 0.7rem 0 0.3rem;
+    }
+    .amount small {
+      font-size: 1rem;
+      letter-spacing: 0;
+      font-family: "Geist", sans-serif;
+      font-weight: 400;
+      opacity: 0.75;
+    }
+    .price-card ul {
+      list-style: none;
+      margin: 1.2rem 0 1.5rem;
+      display: grid;
+      gap: 0.45rem;
+    }
+    .price-card li {
+      padding-left: 1.1rem;
+      position: relative;
+      font-size: 1.05rem;
+    }
+    .price-card li::before {
+      content: "";
+      width: 0.45rem;
+      height: 0.45rem;
+      border-radius: 50%;
+      background: var(--copper);
+      position: absolute;
+      left: 0;
+      top: 0.55rem;
+    }
+    .price-card.featured li::before { background: var(--copper-light); }
+    .price-card .btn { width: 100%; }
+    .price-card.featured .btn-primary {
+      background: var(--sheet);
+      color: var(--green-deep);
+    }
+
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1rem;
+    }
+    .step {
+      border-top: 2px solid var(--green);
+      padding-top: 0.9rem;
+    }
+    .step .n {
+      font-family: "Geist", sans-serif;
+      font-size: 0.72rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--copper);
+    }
+    .step h3 {
+      font-family: "Fraunces", Georgia, serif;
+      font-size: 1.25rem;
+      font-weight: 520;
+      margin: 0.35rem 0 0.4rem;
+    }
+    .step p { color: var(--ink-soft); font-size: 1.02rem; }
+
+    .honest {
+      background: #e7efe8;
+      border-radius: 1.3rem;
+      padding: 1.6rem 1.8rem;
+      margin-top: 2.2rem;
+    }
+    .honest h3 {
+      font-family: "Fraunces", Georgia, serif;
+      font-size: 1.3rem;
+      font-weight: 520;
+      margin-bottom: 0.4rem;
+    }
+
+    details {
+      border-bottom: 1px solid var(--rule);
+      padding: 0.95rem 0;
+    }
+    summary {
+      font-family: "Geist", sans-serif;
+      font-weight: 600;
+      font-size: 1rem;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+    summary::-webkit-details-marker { display: none; }
+    summary::after { content: "+"; color: var(--copper); font-weight: 400; }
+    details[open] summary::after { content: "–"; }
+    details p {
+      margin-top: 0.65rem;
+      color: var(--ink-soft);
+      max-width: 40rem;
+    }
+
+    .cta-final {
+      text-align: center;
+      padding-bottom: 5rem;
+    }
+    .cta-final h2 { margin-inline: auto; max-width: 20ch; }
+    .cta-final .lede { margin-inline: auto; }
+    .cta-final .hero-actions { justify-content: center; }
+
+    footer {
+      background: var(--green-deep);
+      color: #C9C3B6;
+      padding: 2.4rem 0 2.6rem;
+      font-family: "Geist", sans-serif;
+      font-size: 0.82rem;
+    }
+    footer .wrap {
+      display: flex;
+      justify-content: space-between;
+      gap: 2rem;
+      flex-wrap: wrap;
+    }
+    footer strong {
+      color: #F4EFE6;
+      font-family: "Fraunces", Georgia, serif;
+      font-size: 1.15rem;
+      font-weight: 520;
+      display: block;
+      margin-bottom: 0.35rem;
+    }
+    footer a { color: var(--copper-light); }
+
+    @media (max-width: 900px) {
+      .hero, .split, .pricing, .trust-row, .grid-9, .branches, .steps {
+        grid-template-columns: 1fr 1fr;
+      }
+      .hero { gap: 2.2rem; padding: 2.4rem 0 3rem; }
+      .phone { justify-self: start; }
+    }
+    @media (max-width: 680px) {
+      .hero, .split, .pricing, .trust-row, .grid-9, .branches, .steps {
+        grid-template-columns: 1fr;
+      }
+      nav ul { display: none; }
+      section { padding: 3.2rem 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="nav">
+      <a class="logo" href="#top">Wenswerk <span>2026–2027</span></a>
+      <nav>
+        <ul>
+          <li><a href="#inhoud">Inhoud</a></li>
+          <li><a href="#voorbeeld">Voorbeeld</a></li>
+          <li><a href="#prijzen">Prijzen</a></li>
+          <li><a href="#vragen">Vragen</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section class="hero" id="top" style="padding-top: 3.4rem;">
+      <div>
+        <p class="eyebrow">Eindejaars- en nieuwjaarsteksten</p>
+        <h1>Een goede eindejaarsgroet hoeft <em>geen avond</em> te kosten.</h1>
+        <p class="lede">Een compleet pakket WhatsApp-, e-mail- en socialteksten voor lokale ondernemers. Jij vult je naam en openingstijden in — en verstuurt. Geen abonnement, geen extra software.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#prijzen">Bekijk de pakketten · €37</a>
+          <a class="btn btn-secondary" href="voorbeelden/wenspakket-kapper.html">Lees een echt voorbeeld</a>
+        </div>
+        <p class="micro">Inclusief btw · Betalen via iDEAL · Levering per e-mail na betaling</p>
+      </div>
+      <div class="phone" aria-hidden="true">
+        <div class="phone-screen">
+          <div class="phone-bar">
+            <small>WhatsApp · voorbeeld uit het kapperspakket</small>
+            <strong>Kapsalon Linden</strong>
+          </div>
+          <div class="bubble-wrap">
+            <div class="bubble">
+              <p>Hoi Sanne,</p>
+              <p>Een kort berichtje nu het jaar bijna om is. Dankjewel dat je dit jaar weer bij ons in de stoel zat. We vinden het fijn dat we je haar mochten doen — en hopelijk tot snel in het nieuwe jaar.</p>
+              <p>Van 25 t/m 26 december en 1 januari zijn we dicht. Dinsdag 29 december zijn we weer open.</p>
+              <p>Fijne dagen, ook namens het team,<br>Noor · Kapsalon Linden</p>
+              <span class="time">vandaag 09:14</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div class="trust-row">
+    <div class="wrap" style="display:contents">
+      <div><strong>€37</strong> per branchepakket, eenmalig</div>
+      <div><strong>9 onderdelen</strong> plus 8 startberichten voor januari</div>
+      <div><strong>8 branches</strong> klaar, op maat vanaf €97</div>
+      <div><strong>Geen nep-reviews</strong> — je leest eerst een echt voorbeeld</div>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap split">
+      <div>
+        <p class="eyebrow">Waarom dit nu</p>
+        <h2>December is kort. Een blanco berichtvenster wordt alleen maar langer.</h2>
+        <p class="section-intro">De meeste ondernemers willen hun klanten wél bedanken. Ze stellen het alleen uit tot het te laat voelt, of sturen een tekst die naar een sjabloon ruikt. Dat is zonde, want een korte, warme groet is vaak het laatste wat iemand van je bedrijf dit jaar leest.</p>
+      </div>
+      <ul class="problem-list">
+        <li>
+          <h3>Je wilt iets sturen, maar niet iets stijfs</h3>
+          <p>Een standaard “wij wensen u prettige feestdagen” is beleefd en vergeetbaar. Dit pakket is kort, specifiek en in gewone Nederlandse zinnen.</p>
+        </li>
+        <li>
+          <h3>Kerst én nieuwjaar vragen om twee momenten</h3>
+          <p>Je krijgt een bericht voor de feestdagen, een nieuwjaarswens, en berichten voor als je weer open bent. Zo heb je tot 1 januari iets bruikbaars.</p>
+        </li>
+        <li>
+          <h3>Een review vragen voelt al snel opdringerig</h3>
+          <p>Daarom zit het reviewverzoek in een apart, later bericht. Eerst bedanken, daarna pas vragen — in de eerste week van januari.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="contents" id="inhoud">
+    <div class="wrap">
+      <p class="eyebrow">Wat je krijgt</p>
+      <h2>Het Wenspakket, in één bestand.</h2>
+      <p class="section-intro">Elk branchepakket is een overzichtelijk document met kant-en-klare teksten en duidelijke plekken om je naam, team en openingstijden in te vullen. Je kopieert, past aan, en verstuurt.</p>
+      <div class="grid-9">
+        <div class="item"><span class="num">01</span><h3>WhatsApp</h3><p>Een korte en een iets langere versie, klaar om naar je klantdatabase of je vaste gezichten te sturen.</p></div>
+        <div class="item"><span class="num">02</span><h3>E-mail</h3><p>Een warme eindejaarsmail, inclusief onderwerpregel en een variant die iets zakelijker blijft.</p></div>
+        <div class="item"><span class="num">03</span><h3>Social post</h3><p>Een Instagram- of Facebookbericht met bijschrift, in de toon van jouw vak.</p></div>
+        <div class="item"><span class="num">04</span><h3>Stories</h3><p>Drie korte story-teksten: bedankje, openingstijden, en een nieuwjaarswens.</p></div>
+        <div class="item"><span class="num">05</span><h3>Nieuwjaarswens</h3><p>Apart bericht voor 1 januari, zodat je niet dezelfde tekst twee keer stuurt.</p></div>
+        <div class="item"><span class="num">06</span><h3>Reviewverzoek</h3><p>Een vriendelijk Google-reviewbericht voor de eerste week van januari, niet in dezelfde adem als de groet.</p></div>
+        <div class="item"><span class="num">07</span><h3>Kaartje of cadeaubon</h3><p>Korte teksten voor een fysieke kaart, een cadeaubon of een etalagebericht.</p></div>
+        <div class="item"><span class="num">08</span><h3>Openingstijden</h3><p>Een invulbaar bericht over sluiting rond kerst, oud en nieuw, en wanneer je weer open bent.</p></div>
+        <div class="item"><span class="num">09</span><h3>Start januari</h3><p>Acht korte berichten voor de eerste weken van 2027, zodat het pakket na de kerst nog iets oplevert.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="voorbeeld">
+    <div class="wrap split">
+      <div>
+        <p class="eyebrow">Eerlijk voorbeeld</p>
+        <h2>Niet een sterrenregen. Een tekst die je zo zou kunnen sturen.</h2>
+        <p class="section-intro">Wenswerk is nieuw. We verzinnen geen tevreden klanten. Hieronder een fragment uit het kapperspakket; alle acht branchepakketten kun je alvast helemaal lezen — hetzelfde soort document dat je na betaling ontvangt.</p>
+        <a class="btn btn-secondary" href="voorbeelden/wenspakket-kapper.html">Open het kapperspakket</a>
+      </div>
+      <div class="example-block">
+        <p class="label">Uit het e-mailgedeelte · Kapsalon Linden</p>
+        <h3>Onderwerp: Dankjewel voor dit jaar — en fijne dagen</h3>
+        <blockquote>
+          Beste Sanne,<br><br>
+          Nu het jaar bijna om is, wilden we je kort bedanken. Fijn dat je dit jaar weer bij ons langs bent geweest. Of je nu kwam voor een knipbeurt, kleur, of gewoon omdat het tijd was: we vinden het bijzonder dat je voor ons kiest.<br><br>
+          Rond de feestdagen zijn we een paar dagen dicht. De exacte tijden staan onderaan deze mail. We hopen je in het nieuwe jaar weer in de stoel te zien.<br><br>
+          Fijne dagen, en tot snel.<br>
+          Noor en het team van Kapsalon Linden
+        </blockquote>
+        <p class="note">In het pakket staan dezelfde teksten met invulvelden, plus een kortere WhatsApp-versie en een nieuwjaarsvariant.</p>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top: 0;">
+    <div class="wrap">
+      <p class="eyebrow">Voor wie</p>
+      <h2>Acht branches, in de taal van het vak.</h2>
+      <p class="section-intro">Elk pakket is apart geschreven. Een lunchroom krijgt geen kapperszin, en een rijschool geen salonverhaal. Staat jouw vak er niet bij, dan is er het pakket op maat.</p>
+      <div class="branches">
+        <a class="branch" href="voorbeelden/wenspakket-kapper.html">Kappers &amp; barbershops<span>Klaar, ter inzage</span></a>
+        <a class="branch" href="voorbeelden/wenspakket-salon.html">Salons &amp; nagelstudios<span>Klaar, ter inzage</span></a>
+        <a class="branch" href="voorbeelden/wenspakket-praktijk.html">Fysio- en zorgpraktijken<span>Klaar, ter inzage</span></a>
+        <a class="branch" href="voorbeelden/wenspakket-horeca.html">Horeca<span>Lunchroom, café, restaurant · klaar</span></a>
+        <a class="branch" href="voorbeelden/wenspakket-sport.html">Sport, yoga &amp; pilates<span>Klaar, ter inzage</span></a>
+        <a class="branch" href="voorbeelden/wenspakket-winkel.html">Kleding- &amp; interieurwinkels<span>Klaar, ter inzage</span></a>
+        <a class="branch" href="voorbeelden/wenspakket-rijschool.html">Rijscholen<span>Klaar, ter inzage</span></a>
+        <a class="branch" href="voorbeelden/wenspakket-dieren.html">Dierenartsen &amp; groomers<span>Klaar, ter inzage</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="prijzen">
+    <div class="wrap">
+      <p class="eyebrow">Prijzen</p>
+      <h2>Eenmalig. Geen abonnement.</h2>
+      <p class="section-intro">Je betaalt via iDEAL. Zodra de betaling binnen is, ontvang je het pakket per e-mail. Prijzen zijn inclusief btw.</p>
+      <div class="pricing">
+        <div class="price-card featured">
+          <p class="kicker">Meest gekozen</p>
+          <h3>Branchepakket</h3>
+          <p>Alle teksten voor één vak, klaar om aan te passen en te versturen.</p>
+          <p class="amount">€37 <small>incl. btw</small></p>
+          <ul>
+            <li>9 tekstonderdelen plus 8 januari-berichten</li>
+            <li>Invulvelden voor naam, team en openingstijden</li>
+            <li>Korte gebruiksaanwijzing en een verzendchecklist</li>
+            <li>Levering als overzichtelijk document (PDF en HTML)</li>
+          </ul>
+          <a class="btn btn-primary" href="https://payment-links.mollie.com/payment/GZmNqBdF3QoSYu7M9pGLL">Bestellen via iDEAL · €37</a>
+        </div>
+        <div class="price-card">
+          <p class="kicker">Op maat</p>
+          <h3>Jouw bedrijfsnaam erin</h3>
+          <p>Wij schrijven het pakket in jouw toon, met jouw naam en details al ingevuld.</p>
+          <p class="amount">€97 <small>incl. btw</small></p>
+          <ul>
+            <li>Alles uit het branchepakket</li>
+            <li>Teksten opgesteld aan de hand van jouw website of een korte briefing</li>
+            <li>Levering binnen drie werkdagen na ontvangst van je gegevens</li>
+          </ul>
+          <a class="btn btn-secondary" href="https://payment-links.mollie.com/payment/hrxK8BcTyZCCVt2vSUnze">Op maat aanvragen · €97</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <p class="eyebrow">Hoe het werkt</p>
+      <h2>Vier stappen, verder bijna niets.</h2>
+      <div class="steps">
+        <div class="step"><p class="n">Stap 1</p><h3>Kies je vak</h3><p>Of vraag het pakket op maat als jouw branche er niet bij staat.</p></div>
+        <div class="step"><p class="n">Stap 2</p><h3>Betaal met iDEAL</h3><p>Eenmalig, veilig, via een Nederlandse betaallink.</p></div>
+        <div class="step"><p class="n">Stap 3</p><h3>Ontvang het pakket</h3><p>Het document komt in je mailbox. Bij een pakket op maat eerst een korte intake.</p></div>
+        <div class="step"><p class="n">Stap 4</p><h3>Vul in en verstuur</h3><p>Naam, openingstijden, klaar. Meestal binnen een kwartier gedaan.</p></div>
+      </div>
+      <div class="honest">
+        <h3>Een eerlijke kanttekening</h3>
+        <p>Dit product is nieuw. We beloven geen omzetgroei, geen gegarandeerde reviews en geen “laatste 3 stuks”. Wat we wél beloven: bruikbare teksten in gewone taal, die je zelf kunt aanpassen, en een reviewverzoek dat je klanten niet voor de voeten loopt.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="vragen">
+    <div class="wrap" style="max-width: 820px;">
+      <p class="eyebrow">Vragen</p>
+      <h2>Kort en duidelijk.</h2>
+      <details open>
+        <summary>Wanneer moet ik het kerstbericht versturen?</summary>
+        <p>Het liefst tussen 15 en 22 december, zodat mensen het nog lezen voordat ze vrij zijn. Ben je te laat voor kerst, dan blijft de nieuwjaarswens tot 1 januari bruikbaar. De januari-berichten kun je daarna nog gebruiken.</p>
+      </details>
+      <details>
+        <summary>Mag ik de teksten aanpassen?</summary>
+        <p>Ja, dat is juist de bedoeling. De teksten zijn van jou om te gebruiken voor je eigen bedrijf. Je mag ze niet doorverkopen of als eigen templates aanbieden.</p>
+      </details>
+      <details>
+        <summary>Krijg ik een bestand of een inlog?</summary>
+        <p>Een bestand, geen abonnement en geen extra programma. Je ontvangt het pakket als PDF en als HTML-document dat je in je browser opent en uit kunt printen of kopiëren.</p>
+      </details>
+      <details>
+        <summary>Wat als mijn branche er niet bij staat?</summary>
+        <p>Kies dan het pakket op maat voor €97. Je stuurt een link naar je website of een paar zinnen over je toon, en je krijgt teksten met jouw bedrijfsnaam er al in.</p>
+      </details>
+      <details>
+        <summary>Hoe snel is het pakket op maat klaar?</summary>
+        <p>Binnen drie werkdagen na ontvangst van je gegevens. In de week voor kerst houden we daar scherp rekening mee, zodat je nog op tijd kunt versturen.</p>
+      </details>
+      <details>
+        <summary>Kan ik geld terugkrijgen?</summary>
+        <p>Bij het kant-en-klare branchepakket niet, omdat je direct het volledige document ontvangt. Klopt er iets niet in het bestand, dan lossen we dat vanzelfsprekend op. Bij een pakket op maat overleggen we eerst, zodat je weet wat je krijgt.</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="cta-final" id="bestellen">
+    <div class="wrap">
+      <p class="eyebrow">Klaar om te versturen</p>
+      <h2>Zet je eindejaarsgroet deze week de deur uit.</h2>
+      <p class="lede">Alle acht branchepakketten kun je alvast helemaal lezen. Kies hieronder het branchepakket of het pakket op maat.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="https://payment-links.mollie.com/payment/GZmNqBdF3QoSYu7M9pGLL">Branchepakket · €37</a>
+        <a class="btn btn-secondary" href="https://payment-links.mollie.com/payment/hrxK8BcTyZCCVt2vSUnze">Pakket op maat · €97</a>
+      </div>
+      <p class="micro" style="margin-top: 1rem;">Na betaling sturen we het pakket per e-mail.</p>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div>
+        <strong>Wenswerk</strong>
+        Eindejaars- en nieuwjaarsteksten voor lokale ondernemers.<br>
+        Een aanbod van Moes Service<br>
+        Jacob van Lennepkade 155H, 1054 ZL Amsterdam<br>
+        <a href="mailto:info@moesservice.nl">info@moesservice.nl</a> · <a href="tel:0103216207">010-3216207</a><br>
+        KvK 89891341 · Btw NL004768881B25<br>
+      </div>
+      <div>
+        Prijzen inclusief btw.<br>
+        Teksten zijn templates; je past ze zelf aan. Dit is geen marketingbureau-abonnement en geen juridisch advies.
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
