@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wenspakket Kapper — voorbeeld van wat je ontvangt</title>
+  <style>
+    @font-face {
+      font-family: "Fraunces";
+      src: url("../fonts/Fraunces-Variable.ttf") format("truetype");
+      font-weight: 100 900;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Fraunces";
+      src: url("../fonts/Fraunces-Italic-Variable.ttf") format("truetype");
+      font-weight: 100 900;
+      font-style: italic;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Newsreader";
+      src: url("../fonts/Newsreader-Variable.ttf") format("truetype");
+      font-weight: 200 800;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Newsreader";
+      src: url("../fonts/Newsreader-Italic-Variable.ttf") format("truetype");
+      font-weight: 200 800;
+      font-style: italic;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Geist";
+      src: url("../fonts/Geist-Variable.ttf") format("truetype");
+      font-weight: 100 900;
+      font-style: normal;
+      font-display: swap;
+    }
+    :root {
+      --paper: #F6F1E8;
+      --sheet: #FFFcf7;
+      --ink: #1A1814;
+      --soft: #4F4A41;
+      --muted: #7A7468;
+      --green: #1C3D32;
+      --green-deep: #10261F;
+      --copper: #A97848;
+      --rule: #D6CDBD;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #e4ddd0;
+      color: var(--ink);
+      font-family: "Newsreader", "Times New Roman", serif;
+      font-size: 1.05rem;
+      line-height: 1.6;
+    }
+    .page {
+      width: min(820px, calc(100% - 1.5rem));
+      margin: 1.4rem auto 3rem;
+      background: var(--sheet);
+      border: 1px solid #d8d0c2;
+      box-shadow: 0 12px 40px rgba(26,24,20,0.08);
+    }
+    .bar {
+      background: var(--green-deep);
+      color: #E9E3D6;
+      font-family: "Geist", system-ui, sans-serif;
+      font-size: 0.78rem;
+      padding: 0.7rem 1.6rem;
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+    .bar a { color: #D4B48A; }
+    .inner { padding: 2.4rem 2.5rem 3rem; }
+    .kicker {
+      font-family: "Geist", sans-serif;
+      font-size: 0.72rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--copper);
+      margin-bottom: 0.7rem;
+    }
+    h1 {
+      font-family: "Fraunces", Georgia, serif;
+      font-weight: 520;
+      font-size: 2.4rem;
+      letter-spacing: -0.03em;
+      line-height: 1.12;
+      color: var(--green-deep);
+      margin-bottom: 0.7rem;
+    }
+    h1 em { font-style: italic; font-weight: 480; }
+    .lede { color: var(--soft); margin-bottom: 1.4rem; max-width: 38rem; }
+    h2 {
+      font-family: "Fraunces", Georgia, serif;
+      font-weight: 520;
+      font-size: 1.45rem;
+      color: var(--green-deep);
+      margin: 2.1rem 0 0.55rem;
+      padding-top: 1.3rem;
+      border-top: 1px solid var(--rule);
+    }
+    h3 {
+      font-family: "Geist", sans-serif;
+      font-size: 0.84rem;
+      font-weight: 650;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--copper);
+      margin: 1.15rem 0 0.4rem;
+    }
+    p, li { color: var(--ink); }
+    .soft { color: var(--soft); }
+    ul, ol { padding-left: 1.2rem; margin: 0.3rem 0 0.8rem; }
+    li + li { margin-top: 0.25rem; }
+    .card {
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      border-radius: 0.9rem;
+      padding: 1rem 1.15rem;
+      margin: 0.55rem 0 0.9rem;
+      white-space: pre-wrap;
+      font-size: 1.02rem;
+      line-height: 1.55;
+    }
+    .hint {
+      font-family: "Geist", sans-serif;
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-bottom: 0.8rem;
+    }
+    .field { color: var(--green); font-weight: 600; font-family: "Geist", sans-serif; font-size: 0.95em; }
+    .toc { columns: 2; gap: 1.5rem; margin: 0.6rem 0 0.4rem; }
+    .toc li { break-inside: avoid; }
+    footer.colophon {
+      margin-top: 2.4rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--rule);
+      font-family: "Geist", sans-serif;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+    @page { size: A4; margin: 12mm; }
+    @media print {
+      body { background: white; }
+      .page { box-shadow: none; border: 0; width: auto; margin: 0; }
+      .bar { display: none; }
+      .card, ol, ul { break-inside: avoid; }
+      h2 { break-after: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <article class="page">
+    <div class="bar">
+      <span>Wenswerk · voorbeeld van wat de klant ontvangt</span>
+      <a href="../index.html">Terug naar de landingspagina</a>
+    </div>
+    <div class="inner">
+      <p class="kicker">Branchepakket · Kappers &amp; barbershops</p>
+      <h1>Wenspakket <em>Kapper</em></h1>
+      <p class="lede">Kant-en-klare eindejaars- en nieuwjaarsteksten voor je salon. Vul de velden in het groen in, pas aan wat niet als jij klinkt, en verstuur. Dit is een volledig voorbeeldpakket, hetzelfde type document dat een klant na betaling krijgt.</p>
+
+      <p class="hint">Invulvelden staan in het groen, zoals <span class="field">[SALON]</span>. In het uitgewerkte voorbeeld hieronder gebruiken we de fictieve Kapsalon Linden. Die salon bestaat niet; de teksten zijn alleen bedoeld om de toon te laten zien.</p>
+
+      <h2>Hoe je dit gebruikt</h2>
+      <ol>
+        <li>Kies per kanaal één versie (kort of iets langer). Stuur niet alles tegelijk naar dezelfde mensen.</li>
+        <li>Vul <span class="field">[SALON]</span>, <span class="field">[AFZENDER]</span>, <span class="field">[OPENINGSTIJDEN]</span> en eventueel de voornaam in.</li>
+        <li>Lees de tekst hardop. Schrap een zin als die niet als jij klinkt.</li>
+        <li>Stuur het eindejaarsbericht het liefst tussen 15 en 22 december. De nieuwjaarswens op 1 januari. Het reviewverzoek in de eerste week van januari, niet in hetzelfde bericht als de groet.</li>
+      </ol>
+      <p class="soft">Je mag deze teksten gebruiken voor je eigen salon. Je mag ze niet doorverkopen of als eigen templates aanbieden.</p>
+
+      <h2>Inhoud</h2>
+      <ol class="toc">
+        <li>WhatsApp — kort en iets langer</li>
+        <li>E-mail, met onderwerpregel</li>
+        <li>Instagram- of Facebookbericht</li>
+        <li>Drie story-teksten</li>
+        <li>Nieuwjaarswens</li>
+        <li>Reviewverzoek (eerste week januari)</li>
+        <li>Kaartje, cadeaubon en etalage</li>
+        <li>Openingstijden-bericht</li>
+        <li>Acht startberichten voor januari</li>
+        <li>Verzendchecklist</li>
+      </ol>
+
+      <h2>1. WhatsApp</h2>
+      <h3>Korte versie</h3>
+      <div class="card">Hoi <span class="field">[VOORNAAM]</span>,
+
+Een kort berichtje nu het jaar bijna om is. Dankjewel dat je dit jaar weer bij ons in de stoel zat. We vinden het fijn dat we je haar mochten doen — en hopelijk tot snel in het nieuwe jaar.
+
+<span class="field">[OPENINGSTIJDEN]</span>
+
+Fijne dagen, ook namens het team,
+<span class="field">[AFZENDER]</span> · <span class="field">[SALON]</span></div>
+
+      <h3>Iets langere versie</h3>
+      <div class="card">Hoi <span class="field">[VOORNAAM]</span>,
+
+Nu de agenda langzaam leger wordt, wilden we je nog even persoonlijk bedanken. Fijn dat je dit jaar weer bij <span class="field">[SALON]</span> bent geweest — voor een knipbeurt, kleur, of gewoon omdat het tijd was.
+
+We hopen dat je er even tussenuit kunt rond de feestdagen. <span class="field">[OPENINGSTIJDEN]</span>
+
+Een heel goed nieuw jaar, en hopelijk zien we je snel weer.
+
+Groet,
+<span class="field">[AFZENDER]</span></div>
+
+      <h3>Uitgewerkt voorbeeld</h3>
+      <div class="card">Hoi Sanne,
+
+Een kort berichtje nu het jaar bijna om is. Dankjewel dat je dit jaar weer bij ons in de stoel zat. We vinden het fijn dat we je haar mochten doen — en hopelijk tot snel in het nieuwe jaar.
+
+Van 25 t/m 26 december en 1 januari zijn we dicht. Dinsdag 29 december zijn we weer open.
+
+Fijne dagen, ook namens het team,
+Noor · Kapsalon Linden</div>
+
+      <h2>2. E-mail</h2>
+      <h3>Onderwerpregels (kies er één)</h3>
+      <ul>
+        <li>Dankjewel voor dit jaar — en fijne dagen</li>
+        <li>Fijne dagen van ons team, en tot in 2027</li>
+        <li>We zijn er weer na de feestdagen</li>
+      </ul>
+      <h3>Warme versie</h3>
+      <div class="card">Beste <span class="field">[VOORNAAM]</span>,
+
+Nu het jaar bijna om is, wilden we je kort bedanken. Fijn dat je dit jaar weer bij ons langs bent geweest. Of je nu kwam voor een knipbeurt, kleur, of gewoon omdat het tijd was: we vinden het bijzonder dat je voor ons kiest.
+
+Rond de feestdagen zijn we een paar dagen dicht. De exacte tijden staan hieronder. We hopen je in het nieuwe jaar weer in de stoel te zien.
+
+<span class="field">[OPENINGSTIJDEN]</span>
+
+Fijne dagen, en tot snel.
+<span class="field">[AFZENDER]</span> en het team van <span class="field">[SALON]</span></div>
+
+      <h3>Iets zakelijker versie</h3>
+      <div class="card">Beste <span class="field">[VOORNAAM]</span>,
+
+Namens <span class="field">[SALON]</span> bedanken we je voor je bezoeken dit jaar. We wensen je fijne feestdagen en een goed begin van 2027.
+
+Onze openingstijden rond kerst en oud en nieuw:
+<span class="field">[OPENINGSTIJDEN]</span>
+
+Voor een afspraak in januari kun je gewoon reageren op deze mail of bellen naar <span class="field">[TELEFOON]</span>.
+
+Met vriendelijke groet,
+<span class="field">[AFZENDER]</span>
+<span class="field">[SALON]</span></div>
+
+      <h2>3. Instagram- of Facebookbericht</h2>
+      <div class="card">Dit jaar zaten er weer heel wat vertrouwde gezichten in de stoel — en een hoop nieuwe. Dank daarvoor.
+
+We sluiten het jaar rustig af, nemen een paar dagen vrij, en beginnen in januari weer met schone schorten en een volle lade folie.
+
+Fijne dagen, van ons allemaal bij <span class="field">[SALON]</span>.
+
+<span class="field">[OPENINGSTIJDEN, kort]</span>
+
+#kapsalon #eindejaar #dankjewel</div>
+      <p class="hint">Gebruik de hashtags spaarzaam, of laat ze weg als dat beter bij je pagina past. Tag geen klanten zonder hun toestemming.</p>
+
+      <h2>4. Drie story-teksten</h2>
+      <p class="hint">Eén zin per scherm is genoeg. Zet de tekst groot, op een rustige foto van de salon of een detail (stoel, schaar, plantenbak).</p>
+      <h3>Story 1 — bedankje</h3>
+      <div class="card">Dankjewel dat je dit jaar bij ons was.
+Fijne dagen — tot in 2027.</div>
+      <h3>Story 2 — openingstijden</h3>
+      <div class="card">Feestdagen
+Dicht: 25–26 dec en 1 jan
+Weer open: <span class="field">[DATUM]</span></div>
+      <h3>Story 3 — nieuwjaarswens</h3>
+      <div class="card">Een goed nieuw jaar.
+We zijn er weer, de koffie staat klaar.</div>
+
+      <h2>5. Nieuwjaarswens (1 januari)</h2>
+      <div class="card">Beste <span class="field">[VOORNAAM]</span>,
+
+Een heel goed 2027. We hopen dat het nieuwe jaar rustig begint, en dat we je snel weer mogen knippen, kleuren of bijwerken.
+
+We zijn weer open vanaf <span class="field">[EERSTE OPEN DAG]</span>. Tot dan — of tot snel.
+
+Groet,
+<span class="field">[AFZENDER]</span> · <span class="field">[SALON]</span></div>
+
+      <h2>6. Reviewverzoek — eerste week van januari</h2>
+      <p class="soft">Stuur dit niet in hetzelfde bericht als de eindejaarsgroet. Wacht tot je weer open bent, en stuur het alleen naar mensen die onlangs tevreden zijn geweest.</p>
+      <div class="card">Hoi <span class="field">[VOORNAAM]</span>,
+
+Fijn dat je onlangs weer bij ons was. Als je een moment hebt: een korte review op Google helpt andere mensen om ons te vinden. Alleen als het goed voelt, natuurlijk.
+
+Je doet het hier: <span class="field">[GOOGLE-REVIEWLINK]</span>
+
+Dankjewel, en tot de volgende afspraak.
+<span class="field">[AFZENDER]</span></div>
+
+      <h2>7. Kaartje, cadeaubon en etalage</h2>
+      <h3>Kort kaarttekstje</h3>
+      <div class="card">Fijne dagen, en tot in het nieuwe jaar.
+Het team van <span class="field">[SALON]</span></div>
+      <h3>Cadeaubon-wens</h3>
+      <div class="card">Een afspraak bij <span class="field">[SALON]</span>, cadeau gedaan door <span class="field">[GEVER]</span>.
+In te plannen wanneer het jou uitkomt.</div>
+      <h3>Etalage of deurbriefje</h3>
+      <div class="card">Fijne feestdagen.
+<span class="field">[OPENINGSTIJDEN]</span>
+Tot snel, team <span class="field">[SALON]</span></div>
+
+      <h2>8. Openingstijden-bericht (invullen)</h2>
+      <div class="card">Rond de feestdagen hanteren we deze tijden:
+
+Donderdag 24 december: <span class="field">[TIJD, of dicht]</span>
+Vrijdag 25 december: dicht
+Zaterdag 26 december: dicht
+Maandag 28 december: <span class="field">[TIJD]</span>
+Dinsdag 29 december: <span class="field">[TIJD]</span>
+Woensdag 30 december: <span class="field">[TIJD]</span>
+Donderdag 31 december: <span class="field">[TIJD, of dicht]</span>
+Vrijdag 1 januari: dicht
+Weer in het gewone ritme vanaf: <span class="field">[DATUM]</span>
+
+Voor een afspraak in januari: <span class="field">[TELEFOON / LINK]</span></div>
+      <p class="hint">Kopieer alleen de regels die voor jouw salon kloppen. Een korte versie voor WhatsApp kan bijvoorbeeld zo: “Van 25 t/m 26 december en 1 januari zijn we dicht. <span class="field">[DATUM]</span> zijn we weer open.”</p>
+
+      <h2>9. Acht startberichten voor januari</h2>
+      <p class="soft">Gebruik er een paar, niet allemaal in dezelfde week. Bedoeld voor Instagram, Facebook of een kort WhatsApp-statusbericht.</p>
+      <ol>
+        <li><div class="card">We zijn weer open. De stoelen staan klaar, de koffie ook. Welkom terug.</div></li>
+        <li><div class="card">Een nieuw jaar, hetzelfde adres. Afspraak maken kan weer gewoon via <span class="field">[TELEFOON / LINK]</span>.</div></li>
+        <li><div class="card">Cadeaubon gekregen met de feestdagen? Leuk. We plannen het in wanneer het jou uitkomt.</div></li>
+        <li><div class="card">Na twee weken muts is het vaak tijd voor een coupe. We hebben nog een paar plekken deze week.</div></li>
+        <li><div class="card">Nieuwe kleur, dezelfde jezelf. Kom gerust even binnenlopen of stuur een bericht als je wilt overleggen.</div></li>
+        <li><div class="card">Voor de vaste gezichten: de ochtenden in januari zijn vaak het rustigst. Fijn als je liever geen wachtstoel hebt.</div></li>
+        <li><div class="card">We zoeken geen “nieuw jaar, nieuw ik”. Wel een knipbeurt die weer prettig zit. Tot snel.</div></li>
+        <li><div class="card">Als je tevreden was over je laatste bezoek: een korte Google-review helpt anderen om ons te vinden. Link in bio, alleen als het goed voelt.</div></li>
+      </ol>
+
+      <h2>Verzendchecklist</h2>
+      <ul>
+        <li>Eindejaarsgroet verstuurd tussen 15 en 22 december (WhatsApp of e-mail, niet allebei tenzij mensen dat van je gewend zijn).</li>
+        <li>Openingstijden ook op Google, Instagram en de voicemail gezet.</li>
+        <li>Nieuwjaarswens klaargezet of verstuurd op 1 januari.</li>
+        <li>Reviewverzoek alleen naar recente, tevreden klanten, in de eerste week dat je weer open bent.</li>
+        <li>Geen gekopieerde tekst naar een groepsapp van klanten die elkaar kennen, tenzij dat bij jouw salon past.</li>
+        <li>Foto’s van klanten alleen gebruiken als je daar toestemming voor hebt.</li>
+      </ul>
+
+      <footer class="colophon">
+        Wenswerk · Wenspakket Kapper · voorbeelddocument.<br>
+        Teksten zijn templates. Je past ze zelf aan. Dit is geen juridisch advies en geen garantie op afspraken of reviews.<br>
+        © 2026 Wenswerk. Voorbeeld ter inzage bij de landingspagina.
+      </footer>
+    </div>
+  </article>
+</body>
+</html>

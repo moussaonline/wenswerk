@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wenspakket Rijschool — voorbeeld van wat je ontvangt</title>
+  <style>
+    @font-face {
+      font-family: "Fraunces";
+      src: url("../fonts/Fraunces-Variable.ttf") format("truetype");
+      font-weight: 100 900;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Fraunces";
+      src: url("../fonts/Fraunces-Italic-Variable.ttf") format("truetype");
+      font-weight: 100 900;
+      font-style: italic;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Newsreader";
+      src: url("../fonts/Newsreader-Variable.ttf") format("truetype");
+      font-weight: 200 800;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Newsreader";
+      src: url("../fonts/Newsreader-Italic-Variable.ttf") format("truetype");
+      font-weight: 200 800;
+      font-style: italic;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Geist";
+      src: url("../fonts/Geist-Variable.ttf") format("truetype");
+      font-weight: 100 900;
+      font-style: normal;
+      font-display: swap;
+    }
+    :root {
+      --paper: #F6F1E8;
+      --sheet: #FFFcf7;
+      --ink: #1A1814;
+      --soft: #4F4A41;
+      --muted: #7A7468;
+      --green: #1C3D32;
+      --green-deep: #10261F;
+      --copper: #A97848;
+      --rule: #D6CDBD;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #e4ddd0;
+      color: var(--ink);
+      font-family: "Newsreader", "Times New Roman", serif;
+      font-size: 1.05rem;
+      line-height: 1.6;
+    }
+    .page {
+      width: min(820px, calc(100% - 1.5rem));
+      margin: 1.4rem auto 3rem;
+      background: var(--sheet);
+      border: 1px solid #d8d0c2;
+      box-shadow: 0 12px 40px rgba(26,24,20,0.08);
+    }
+    .bar {
+      background: var(--green-deep);
+      color: #E9E3D6;
+      font-family: "Geist", system-ui, sans-serif;
+      font-size: 0.78rem;
+      padding: 0.7rem 1.6rem;
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+    .bar a { color: #D4B48A; }
+    .inner { padding: 2.4rem 2.5rem 3rem; }
+    .kicker {
+      font-family: "Geist", sans-serif;
+      font-size: 0.72rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--copper);
+      margin-bottom: 0.7rem;
+    }
+    h1 {
+      font-family: "Fraunces", Georgia, serif;
+      font-weight: 520;
+      font-size: 2.4rem;
+      letter-spacing: -0.03em;
+      line-height: 1.12;
+      color: var(--green-deep);
+      margin-bottom: 0.7rem;
+    }
+    h1 em { font-style: italic; font-weight: 480; }
+    .lede { color: var(--soft); margin-bottom: 1.4rem; max-width: 38rem; }
+    h2 {
+      font-family: "Fraunces", Georgia, serif;
+      font-weight: 520;
+      font-size: 1.45rem;
+      color: var(--green-deep);
+      margin: 2.1rem 0 0.55rem;
+      padding-top: 1.3rem;
+      border-top: 1px solid var(--rule);
+    }
+    h3 {
+      font-family: "Geist", sans-serif;
+      font-size: 0.84rem;
+      font-weight: 650;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--copper);
+      margin: 1.15rem 0 0.4rem;
+    }
+    p, li { color: var(--ink); }
+    .soft { color: var(--soft); }
+    ul, ol { padding-left: 1.2rem; margin: 0.3rem 0 0.8rem; }
+    li + li { margin-top: 0.25rem; }
+    .card {
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      border-radius: 0.9rem;
+      padding: 1rem 1.15rem;
+      margin: 0.55rem 0 0.9rem;
+      white-space: pre-wrap;
+      font-size: 1.02rem;
+      line-height: 1.55;
+    }
+    .hint {
+      font-family: "Geist", sans-serif;
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-bottom: 0.8rem;
+    }
+    .field { color: var(--green); font-weight: 600; font-family: "Geist", sans-serif; font-size: 0.95em; }
+    .toc { columns: 2; gap: 1.5rem; margin: 0.6rem 0 0.4rem; }
+    .toc li { break-inside: avoid; }
+    footer.colophon {
+      margin-top: 2.4rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--rule);
+      font-family: "Geist", sans-serif;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+    @page { size: A4; margin: 12mm; }
+    @media print {
+      body { background: white; }
+      .page { box-shadow: none; border: 0; width: auto; margin: 0; }
+      .bar { display: none; }
+      .card, ol, ul { break-inside: avoid; }
+      h2 { break-after: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <article class="page">
+    <div class="bar">
+      <span>Wenswerk · voorbeeld van wat de klant ontvangt</span>
+      <a href="../index.html">Terug naar de landingspagina</a>
+    </div>
+    <div class="inner">
+      <p class="kicker">Branchepakket · Rijscholen</p>
+      <h1>Wenspakket <em>Rijschool</em></h1>
+      <p class="lede">Kant-en-klare eindejaars- en nieuwjaarsteksten voor je rijschool. Vul de velden in het groen in, pas aan wat niet als jij klinkt, en verstuur. Dit is een volledig pakket, hetzelfde type document dat een klant na betaling krijgt.</p>
+      <p class="hint">Invulvelden staan in het groen, zoals <span class="field">[RIJSCHOOL]</span>. In het uitgewerkte voorbeeld hieronder gebruiken we de fictieve Rijschool Veldkamp. Die rijschool bestaat niet; de teksten zijn alleen bedoeld om de toon te laten zien. Beloof in geen enkel bericht een geslaagd examen.</p>
+      <h2>Hoe je dit gebruikt</h2>
+      <ol>
+        <li>Kies per kanaal één versie (kort of iets langer). Stuur niet alles tegelijk naar dezelfde leerlingen.</li>
+        <li>Vul <span class="field">[RIJSCHOOL]</span>, <span class="field">[AFZENDER]</span>, <span class="field">[EERSTE LESDAG]</span> en eventueel de voornaam in.</li>
+        <li>Lees de tekst hardop. Schrap elke zin die klinkt als een garantie op slagen.</li>
+        <li>Stuur het eindejaarsbericht het liefst tussen 15 en 22 december, met een duidelijke eerste lesdag. De nieuwjaarswens op 1 januari. Het reviewverzoek in de eerste week van januari, niet vlak na een zak-examen.</li>
+      </ol>
+      <p class="soft">Je mag deze teksten gebruiken voor je eigen rijschool. Je mag ze niet doorverkopen of als eigen templates aanbieden.</p>
+      <h2>Inhoud</h2>
+      <ol class="toc">
+        <li>WhatsApp — kort en iets langer</li>
+        <li>E-mail, met onderwerpregel</li>
+        <li>Instagram- of Facebookbericht</li>
+        <li>Drie story-teksten</li>
+        <li>Nieuwjaarswens</li>
+        <li>Reviewverzoek (eerste week januari)</li>
+        <li>Kaartje, cadeaubon en deurtekst</li>
+        <li>Openingstijden-bericht</li>
+        <li>Acht startberichten voor januari</li>
+        <li>Verzendchecklist</li>
+      </ol>
+      <h2>1. WhatsApp</h2>
+      <h3>Korte versie</h3>
+      <div class="card">Hoi <span class="field">[VOORNAAM]</span>,
+
+Dankjewel voor je vertrouwen dit jaar — in de lesauto, bij de theorie, of onderweg naar je examen. We wensen je fijne dagen. Lessen plannen we weer in vanaf <span class="field">[EERSTE LESDAG]</span>.
+
+Fijne jaarwisseling,
+<span class="field">[AFZENDER]</span> · <span class="field">[RIJSCHOOL]</span></div>
+      <h3>Iets langere versie</h3>
+      <div class="card">Hoi <span class="field">[VOORNAAM]</span>,
+
+Voor de lesauto een paar dagen stilstaat, wilden we je nog even bedanken. Fijn dat je dit jaar bij <span class="field">[RIJSCHOOL]</span> rijdt, of dat je net begonnen bent. Geniet van de dagen thuis; de lessen pakken we daarna gewoon weer op.
+
+Eerste lesdag na de feestdagen: <span class="field">[EERSTE LESDAG]</span>.
+Heb je al een examendatum in januari, dan hoor je van ons over de planning.
+
+Een goed nieuw jaar, en tot in de auto.
+<span class="field">[AFZENDER]</span></div>
+      <h3>Uitgewerkt voorbeeld</h3>
+      <div class="card">Hoi Daan,
+
+Dankjewel voor je vertrouwen dit jaar — in de lesauto, bij de theorie, of onderweg naar je examen. We wensen je fijne dagen. Lessen plannen we weer in vanaf maandag 4 januari.
+
+Fijne jaarwisseling,
+Koen · Rijschool Veldkamp</div>
+      <h2>2. E-mail</h2>
+      <h3>Onderwerpregels (kies er één)</h3>
+      <ul>
+        <li>Fijne dagen — en wanneer we weer rijden</li>
+        <li>Lessen na de feestdagen</li>
+        <li>Dank voor je vertrouwen dit jaar</li>
+      </ul>
+      <h3>Warme versie</h3>
+      <div class="card">Beste <span class="field">[VOORNAAM]</span>,
+
+Een korte groet nu het jaar bijna om is. Dankjewel voor het vertrouwen in <span class="field">[RIJSCHOOL]</span> — of je nu midden in je lessen zit, theorie leert, of al een examendatum hebt.
+
+Rond de feestdagen rijden we niet / rijden we beperkt. De eerste gewone lesdag is <span class="field">[EERSTE LESDAG]</span>. Heb je een examen in januari, dan nemen we nog contact met je op over de lessen ervoor.
+
+Fijne dagen, en tot in de auto.
+<span class="field">[AFZENDER]</span>
+<span class="field">[RIJSCHOOL]</span></div>
+      <h3>Iets zakelijker versie</h3>
+      <div class="card">Beste <span class="field">[VOORNAAM]</span>,
+
+Namens <span class="field">[RIJSCHOOL]</span> danken we je voor je vertrouwen dit jaar. We wensen je prettige feestdagen en een goede start van 2027.
+
+Er zijn geen lessen op: <span class="field">[SLUITINGSDAGEN]</span>.
+Eerste lesdag: <span class="field">[EERSTE LESDAG]</span>.
+
+Voor vragen over je lespakket, theorie of een examendatum kun je mailen of appen naar <span class="field">[TELEFOON / MAIL]</span>.
+
+Met vriendelijke groet,
+<span class="field">[AFZENDER]</span>
+<span class="field">[RIJSCHOOL]</span></div>
+      <h2>3. Instagram- of Facebookbericht</h2>
+      <div class="card">Dank aan iedereen die dit jaar bij ons in de auto stapte, theorie leerde, of op examendag zijn of haar best deed. Dat vertrouwen nemen we serieus.
+
+De lesauto blijft een paar dagen stilstaan. Daarna plannen we weer gewoon in.
+
+Eerste lesdag: <span class="field">[EERSTE LESDAG]</span>.
+
+Fijne dagen, van <span class="field">[RIJSCHOOL]</span>.</div>
+      <p class="hint">Zet geen leerlingen, examens of kentekens op de foto zonder toestemming. Deel geen examenuitslagen, ook niet als iemand geslaagd is, tenzij die persoon dat zelf wil en je dat samen afspreekt.</p>
+      <h2>4. Drie story-teksten</h2>
+      <p class="hint">Eén zin per scherm. Een foto van de auto zonder leerling, of van de leslocatie, is genoeg.</p>
+      <h3>Story 1 — bedankje</h3>
+      <div class="card">Dank voor je vertrouwen dit jaar.
+Fijne dagen, en tot in de auto.</div>
+      <h3>Story 2 — openingstijden</h3>
+      <div class="card">Geen lessen:
+<span class="field">[SLUITINGSDAGEN]</span>
+Weer rijden vanaf <span class="field">[EERSTE LESDAG]</span></div>
+      <h3>Story 3 — nieuwjaarswens</h3>
+      <div class="card">Een goed nieuw jaar.
+We plannen weer in vanaf <span class="field">[DATUM]</span>.</div>
+      <h2>5. Nieuwjaarswens (1 januari)</h2>
+      <div class="card">Beste <span class="field">[VOORNAAM]</span>,
+
+Een goed 2027. We hopen dat het jaar rustig begint. De lessen pakken we weer op vanaf <span class="field">[EERSTE LESDAG]</span> — in het tempo dat bij jouw planning past.
+
+Tot in de auto,
+<span class="field">[AFZENDER]</span> · <span class="field">[RIJSCHOOL]</span></div>
+      <h2>6. Reviewverzoek — eerste week van januari</h2>
+      <p class="soft">Stuur dit niet vlak na een examen, en niet in hetzelfde bericht als de eindejaarsgroet. Alleen naar leerlingen of ouders die onlangs tevreden waren. Nooit als voorwaarde voor een lespakket.</p>
+      <div class="card">Hoi <span class="field">[VOORNAAM]</span>,
+
+Als je tevreden bent over je lessen tot nu toe en je er een moment voor hebt: een korte review op Google helpt andere leerlingen om ons te vinden. Alleen als het goed voelt. Je hoeft niets over je examen te zeggen.
+
+Je doet het hier: <span class="field">[GOOGLE-REVIEWLINK]</span>
+
+Dankjewel, en tot een volgende les.
+<span class="field">[AFZENDER]</span> · <span class="field">[RIJSCHOOL]</span></div>
+      <h2>7. Kaartje, cadeaubon en bericht op de lesauto of deur</h2>
+      <h3>Kort kaarttekstje</h3>
+      <div class="card">Fijne dagen, en tot in de auto in het nieuwe jaar.
+<span class="field">[AFZENDER]</span> · <span class="field">[RIJSCHOOL]</span></div>
+      <h3>Cadeaubon rijles</h3>
+      <div class="card">Een rijles of lespakket bij <span class="field">[RIJSCHOOL]</span>, cadeau van <span class="field">[GEVER]</span>.
+In te plannen in overleg, vanaf <span class="field">[EERSTE LESDAG]</span>.</div>
+      <h3>Briefje op de deur of in een ouderbericht</h3>
+      <div class="card">Fijne feestdagen.
+Geen lessen: <span class="field">[SLUITINGSDAGEN]</span>.
+Weer rijden: <span class="field">[EERSTE LESDAG]</span>.
+Groet, <span class="field">[RIJSCHOOL]</span></div>
+
+      <h2>8. Openingstijden-bericht (invullen)</h2>
+      <div class="card">Rond de feestdagen rijden we als volgt:
+
+Donderdag 24 december: <span class="field">[LAATSTE LES / geen les]</span>
+Vrijdag 25 december: geen les
+Zaterdag 26 december: geen les
+Maandag 28 t/m woensdag 30 december: <span class="field">[WEL / GEEN LESSEN]</span>
+Donderdag 31 december: geen les / <span class="field">[LAATSTE BLOK]</span>
+Vrijdag 1 januari: geen les
+Eerste gewone lesdag: <span class="field">[EERSTE LESDAG]</span>
+
+Examen in januari? Dan hoor je van ons over de lessen ervoor.
+Plannen of verzetten: <span class="field">[TELEFOON / WHATSAPP]</span></div>
+      <p class="hint">Zet de eerste lesdag ook in je planningsapp, zodat leerlingen niet zelf hoeven te gokken. Een korte WhatsApp-versie kan zo: “Van 25 dec t/m 1 jan geen lessen. We rijden weer vanaf <span class="field">[EERSTE LESDAG]</span>.”</p>
+      <h2>9. Acht startberichten voor januari</h2>
+      <p class="soft">Gebruik er een paar, niet allemaal in dezelfde week. Geen druk over examens, geen “dit jaar ga je het halen”.</p>
+      <ol>
+        <li><div class="card">We rijden weer. App gerust voor een les, dan plannen we iets in dat in je agenda past.</div></li>
+        <li><div class="card">Welkom terug in de auto. We beginnen gewoon weer waar we waren gebleven.</div></li>
+        <li><div class="card">Een rijles cadeau gekregen? Leuk. Stuur een bericht, dan kijken we samen naar een eerste moment.</div></li>
+        <li><div class="card">Theorie nog niet af? In januari starten we weer met <span class="field">[THEORIELES / OEFENAVOND]</span>, als we die geven. Anders oefen je gewoon in je eigen tempo.</div></li>
+        <li><div class="card">Heb je al een examendatum? Dan stemmen we de lessen daarop af. Geen garanties, wél een heldere planning.</div></li>
+        <li><div class="card">De eerste week is vaak nog wat flexibeler in te plannen. Handig als je bij wilt komen van de feestdagen.</div></li>
+        <li><div class="card">Gladheid of slecht weer? Als een les niet door kan gaan, hoor je dat van ons. We zetten 'm dan gewoon verzet.</div></li>
+        <li><div class="card">Tevreden over je lessen? Een korte Google-review helpt anderen ons te vinden. Alleen als het goed voelt, en zonder examenverhalen die je liever privé houdt.</div></li>
+      </ol>
+      <h2>Verzendchecklist</h2>
+      <ul>
+        <li>Eindejaarsgroet verstuurd tussen 15 en 22 december, met een duidelijke eerste lesdag.</li>
+        <li>Sluitingsdagen gezet in de planningsapp, op Google en eventueel in een bericht aan ouders van jonge leerlingen.</li>
+        <li>Nieuwjaarswens klaargezet of verstuurd op 1 januari.</li>
+        <li>Reviewverzoek alleen naar tevreden leerlingen of ouders, niet vlak na een zak-examen, en nooit als voorwaarde.</li>
+        <li>Geen foto’s van leerlingen, examens of kentekens plaatsen zonder toestemming, en geen uitslagen delen zonder overleg.</li>
+        <li>Nergens een garantie op slagen zetten, ook niet als grap.</li>
+      </ul>
+      <footer class="colophon">
+        Wenswerk · Wenspakket Rijschool · voorbeelddocument.<br>
+        Teksten zijn templates. Je past ze zelf aan. Dit is geen juridisch advies en geen garantie op examens, planning of reviews.<br>
+        © 2026 Wenswerk. Ter inzage bij de landingspagina.
+      </footer>
+    </div>
+  </article>
+</body>
+</html>

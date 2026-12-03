@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wenspakket Fysio- en zorgpraktijk — voorbeeld van wat je ontvangt</title>
+  <style>
+    @font-face {
+      font-family: "Fraunces";
+      src: url("../fonts/Fraunces-Variable.ttf") format("truetype");
+      font-weight: 100 900;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Fraunces";
+      src: url("../fonts/Fraunces-Italic-Variable.ttf") format("truetype");
+      font-weight: 100 900;
+      font-style: italic;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Newsreader";
+      src: url("../fonts/Newsreader-Variable.ttf") format("truetype");
+      font-weight: 200 800;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Newsreader";
+      src: url("../fonts/Newsreader-Italic-Variable.ttf") format("truetype");
+      font-weight: 200 800;
+      font-style: italic;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Geist";
+      src: url("../fonts/Geist-Variable.ttf") format("truetype");
+      font-weight: 100 900;
+      font-style: normal;
+      font-display: swap;
+    }
+    :root {
+      --paper: #F6F1E8;
+      --sheet: #FFFcf7;
+      --ink: #1A1814;
+      --soft: #4F4A41;
+      --muted: #7A7468;
+      --green: #1C3D32;
+      --green-deep: #10261F;
+      --copper: #A97848;
+      --rule: #D6CDBD;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #e4ddd0;
+      color: var(--ink);
+      font-family: "Newsreader", "Times New Roman", serif;
+      font-size: 1.05rem;
+      line-height: 1.6;
+    }
+    .page {
+      width: min(820px, calc(100% - 1.5rem));
+      margin: 1.4rem auto 3rem;
+      background: var(--sheet);
+      border: 1px solid #d8d0c2;
+      box-shadow: 0 12px 40px rgba(26,24,20,0.08);
+    }
+    .bar {
+      background: var(--green-deep);
+      color: #E9E3D6;
+      font-family: "Geist", system-ui, sans-serif;
+      font-size: 0.78rem;
+      padding: 0.7rem 1.6rem;
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+    .bar a { color: #D4B48A; }
+    .inner { padding: 2.4rem 2.5rem 3rem; }
+    .kicker {
+      font-family: "Geist", sans-serif;
+      font-size: 0.72rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--copper);
+      margin-bottom: 0.7rem;
+    }
+    h1 {
+      font-family: "Fraunces", Georgia, serif;
+      font-weight: 520;
+      font-size: 2.4rem;
+      letter-spacing: -0.03em;
+      line-height: 1.12;
+      color: var(--green-deep);
+      margin-bottom: 0.7rem;
+    }
+    h1 em { font-style: italic; font-weight: 480; }
+    .lede { color: var(--soft); margin-bottom: 1.4rem; max-width: 38rem; }
+    h2 {
+      font-family: "Fraunces", Georgia, serif;
+      font-weight: 520;
+      font-size: 1.45rem;
+      color: var(--green-deep);
+      margin: 2.1rem 0 0.55rem;
+      padding-top: 1.3rem;
+      border-top: 1px solid var(--rule);
+    }
+    h3 {
+      font-family: "Geist", sans-serif;
+      font-size: 0.84rem;
+      font-weight: 650;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--copper);
+      margin: 1.15rem 0 0.4rem;
+    }
+    p, li { color: var(--ink); }
+    .soft { color: var(--soft); }
+    ul, ol { padding-left: 1.2rem; margin: 0.3rem 0 0.8rem; }
+    li + li { margin-top: 0.25rem; }
+    .card {
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      border-radius: 0.9rem;
+      padding: 1rem 1.15rem;
+      margin: 0.55rem 0 0.9rem;
+      white-space: pre-wrap;
+      font-size: 1.02rem;
+      line-height: 1.55;
+    }
+    .hint {
+      font-family: "Geist", sans-serif;
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-bottom: 0.8rem;
+    }
+    .field { color: var(--green); font-weight: 600; font-family: "Geist", sans-serif; font-size: 0.95em; }
+    .toc { columns: 2; gap: 1.5rem; margin: 0.6rem 0 0.4rem; }
+    .toc li { break-inside: avoid; }
+    footer.colophon {
+      margin-top: 2.4rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--rule);
+      font-family: "Geist", sans-serif;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+    @page { size: A4; margin: 12mm; }
+    @media print {
+      body { background: white; }
+      .page { box-shadow: none; border: 0; width: auto; margin: 0; }
+      .bar { display: none; }
+      .card, ol, ul { break-inside: avoid; }
+      h2 { break-after: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <article class="page">
+    <div class="bar">
+      <span>Wenswerk · voorbeeld van wat de klant ontvangt</span>
+      <a href="../index.html">Terug naar de landingspagina</a>
+    </div>
+    <div class="inner">
+      <p class="kicker">Branchepakket · Fysio- en zorgpraktijken</p>
+      <h1>Wenspakket <em>Praktijk</em></h1>
+      <p class="lede">Kant-en-klare eindejaars- en nieuwjaarsteksten voor je fysiotherapie- of zorgpraktijk. Vul de velden in het groen in, pas aan wat niet als jouw praktijk klinkt, en verstuur. Dit is een volledig pakket, hetzelfde type document dat een klant na betaling krijgt.</p>
+      <p class="hint">Invulvelden staan in het groen, zoals <span class="field">[PRAKTIJK]</span>. In het uitgewerkte voorbeeld hieronder gebruiken we de fictieve Fysiotherapie Merwede. Die praktijk bestaat niet; de teksten zijn alleen bedoeld om de toon te laten zien. Vermeld geen klachten of behandelingen van individuele cliënten.</p>
+      <h2>Hoe je dit gebruikt</h2>
+      <ol>
+        <li>Kies per kanaal één versie (kort of iets langer). Stuur niet alles tegelijk naar dezelfde mensen.</li>
+        <li>Vul <span class="field">[PRAKTIJK]</span>, <span class="field">[AFZENDER]</span>, <span class="field">[OPENINGSTIJDEN]</span> en <span class="field">[WAARNEMING]</span> in, en eventueel de voornaam.</li>
+        <li>Lees de tekst hardop. Schrap een zin als die te persoonlijk of te stellig klinkt.</li>
+        <li>Stuur het eindejaarsbericht het liefst tussen 15 en 22 december. De nieuwjaarswens op 1 januari. Het reviewverzoek in de eerste week van januari, niet in hetzelfde bericht als de groet, en niet tijdens een lopende behandeling tenzij dat bij jullie past.</li>
+      </ol>
+      <p class="soft">Je mag deze teksten gebruiken voor je eigen praktijk. Je mag ze niet doorverkopen of als eigen templates aanbieden. Dit is geen medisch of juridisch advies.</p>
+      <h2>Inhoud</h2>
+      <ol class="toc">
+        <li>WhatsApp — kort en iets langer</li>
+        <li>E-mail, met onderwerpregel</li>
+        <li>Instagram- of Facebookbericht</li>
+        <li>Drie story-teksten</li>
+        <li>Nieuwjaarswens</li>
+        <li>Reviewverzoek (eerste week januari)</li>
+        <li>Kaartje, wachtkamerbriefje en cadeaubon</li>
+        <li>Openingstijden-bericht</li>
+        <li>Acht startberichten voor januari</li>
+        <li>Verzendchecklist</li>
+      </ol>
+      <h2>1. WhatsApp</h2>
+      <h3>Korte versie</h3>
+      <div class="card">Hoi <span class="field">[VOORNAAM]</span>,
+
+Namens de praktijk een kort bericht voor de feestdagen. Dankjewel voor je vertrouwen dit jaar. We wensen je rustige dagen, en we zijn er weer na de jaarwisseling.
+
+<span class="field">[OPENINGSTIJDEN]</span>
+Voor urgente klachten in de sluitingsdagen: <span class="field">[WAARNEMING]</span>
+
+Hartelijke groet,
+<span class="field">[AFZENDER]</span> · <span class="field">[PRAKTIJK]</span></div>
+      <h3>Iets langere versie</h3>
+      <div class="card">Hoi <span class="field">[VOORNAAM]</span>,
+
+Nu de praktijk een paar dagen dichter gaat, wilden we je nog even bedanken. Fijn dat je dit jaar bij ons was — voor een behandeling, een controle, of een consult. We hopen dat je de komende dagen de tijd krijgt om bij te komen.
+
+<span class="field">[OPENINGSTIJDEN]</span>
+Mocht er iets zijn dat niet kan wachten: <span class="field">[WAARNEMING]</span>.
+
+Een goed nieuw jaar, en tot een volgende afspraak.
+<span class="field">[AFZENDER]</span></div>
+      <h3>Uitgewerkt voorbeeld</h3>
+      <div class="card">Hoi Marieke,
+
+Namens de praktijk een kort bericht voor de feestdagen. Dankjewel voor je vertrouwen dit jaar. We wensen je rustige dagen, en we zijn er weer na de jaarwisseling.
+
+Van 25 december t/m 1 januari zijn we dicht. Maandag 4 januari zijn we weer open.
+Voor urgente klachten in de sluitingsdagen: waarneming via 0XX - XXX XX XX.
+
+Hartelijke groet,
+Thomas · Fysiotherapie Merwede</div>
+      <h2>2. E-mail</h2>
+      <h3>Onderwerpregels (kies er één)</h3>
+      <ul>
+        <li>Fijne dagen van de praktijk — en hoe u ons bereikt</li>
+        <li>Onze sluitingsdagen en waarneming</li>
+        <li>Dank voor uw vertrouwen dit jaar</li>
+      </ul>
+      <h3>Warme versie</h3>
+      <div class="card">Beste <span class="field">[VOORNAAM]</span>,
+
+Namens iedereen van <span class="field">[PRAKTIJK]</span> sturen we je een korte groet. Dankjewel voor het vertrouwen dat je dit jaar in ons stelde. We wensen je rustige feestdagen en een goede start van 2027.
+
+De praktijk is rond de jaarwisseling een aantal dagen gesloten. De tijden en de waarneming staan hieronder. In januari kun je weer gewoon een afspraak maken.
+
+<span class="field">[OPENINGSTIJDEN]</span>
+Waarneming / spoed: <span class="field">[WAARNEMING]</span>
+
+Hartelijke groet,
+<span class="field">[AFZENDER]</span>
+<span class="field">[PRAKTIJK]</span></div>
+      <h3>Iets zakelijker versie</h3>
+      <div class="card">Geachte <span class="field">[VOORNAAM]</span>,
+
+Namens <span class="field">[PRAKTIJK]</span> danken wij u voor het vertrouwen in het afgelopen jaar. Wij wensen u prettige feestdagen en een gezond 2027.
+
+Onze praktijk is gesloten op de onderstaande dagen. Voor klachten die niet kunnen wachten, treft u de waarneming aan.
+
+<span class="field">[OPENINGSTIJDEN]</span>
+Waarneming: <span class="field">[WAARNEMING]</span>
+
+Vanaf <span class="field">[EERSTE OPEN DAG]</span> zijn wij weer volgens het gewone spreekuur bereikbaar. U kunt dan een afspraak maken via <span class="field">[TELEFOON / LINK]</span>.
+
+Met vriendelijke groet,
+<span class="field">[AFZENDER]</span>
+<span class="field">[PRAKTIJK]</span></div>
+      <h2>3. Instagram- of Facebookbericht</h2>
+      <div class="card">De praktijk doet de deur een paar dagen dicht. Dank aan iedereen die dit jaar bij ons kwam — voor een behandeling, advies, of een vervolgafspraak.
+
+<span class="field">[OPENINGSTIJDEN, kort]</span>
+Voor urgente klachten in de sluitingsdagen: zie de link in bio of bel het waarnemingsnummer op ons antwoordapparaat.
+
+Fijne, rustige dagen. We zijn er weer in januari.
+<span class="field">[PRAKTIJK]</span></div>
+      <p class="hint">Zet geen foto’s van cliënten of behandelkamers met herkenbare mensen online zonder uitdrukkelijke toestemming. Noem geen klachten of diagnoses.</p>
+      <h2>4. Drie story-teksten</h2>
+      <p class="hint">Eén korte zin per scherm. Een foto van de gevel, de wachtkamer zonder mensen, of een rustig detail is genoeg.</p>
+      <h3>Story 1 — bedankje</h3>
+      <div class="card">Dank voor uw vertrouwen dit jaar.
+Rustige dagen, en tot in 2027.</div>
+      <h3>Story 2 — openingstijden</h3>
+      <div class="card">Praktijk gesloten
+<span class="field">[DATUMS]</span>
+Waarneming: <span class="field">[WAARNEMING, kort]</span>
+Weer open: <span class="field">[DATUM]</span></div>
+      <h3>Story 3 — nieuwjaarswens</h3>
+      <div class="card">Een goed nieuw jaar.
+Vanaf <span class="field">[DATUM]</span> weer volgens rooster.</div>
+      <h2>5. Nieuwjaarswens (1 januari)</h2>
+      <div class="card">Beste <span class="field">[VOORNAAM]</span>,
+
+Een goed 2027. We hopen dat het jaar rustig begint, en we zijn er weer als je ons nodig hebt.
+
+De praktijk is weer open vanaf <span class="field">[EERSTE OPEN DAG]</span>. Afspraak maken kan via <span class="field">[TELEFOON / LINK]</span>.
+
+Hartelijke groet,
+<span class="field">[AFZENDER]</span> · <span class="field">[PRAKTIJK]</span></div>
+      <h2>6. Reviewverzoek — eerste week van januari</h2>
+      <p class="soft">Stuur dit niet mee met de eindejaarsgroet, en niet tijdens een kwetsbaar moment in een behandeling. Alleen naar cliënten die onlangs tevreden waren en bij wie het verzoek past. Een review mag nooit verplicht voelen.</p>
+      <div class="card">Hoi <span class="field">[VOORNAAM]</span>,
+
+Als je recente afspraak naar tevredenheid was en je er een moment voor hebt: een korte Google-review helpt andere mensen om de praktijk te vinden. Alleen als het goed voelt, en zonder details over je behandeling te noemen.
+
+Je doet het hier: <span class="field">[GOOGLE-REVIEWLINK]</span>
+
+Dankjewel.
+<span class="field">[AFZENDER]</span> · <span class="field">[PRAKTIJK]</span></div>
+      <h2>7. Kaartje, wachtkamerbriefje en eventuele cadeaubon</h2>
+      <h3>Kort kaarttekstje</h3>
+      <div class="card">Fijne feestdagen, en tot in het nieuwe jaar.
+Het team van <span class="field">[PRAKTIJK]</span></div>
+      <h3>Cadeaubon, als jullie die aanbieden</h3>
+      <div class="card">Een afspraak bij <span class="field">[PRAKTIJK]</span>, cadeau van <span class="field">[GEVER]</span>.
+In te plannen in overleg, wanneer het past.</div>
+      <h3>Briefje in de wachtkamer of op de deur</h3>
+      <div class="card">Fijne feestdagen.
+<span class="field">[OPENINGSTIJDEN]</span>
+Waarneming: <span class="field">[WAARNEMING]</span>
+Tot <span class="field">[EERSTE OPEN DAG]</span>, team <span class="field">[PRAKTIJK]</span></div>
+
+      <h2>8. Openingstijden-bericht (invullen)</h2>
+      <div class="card">Rond de feestdagen is de praktijk als volgt bereikbaar:
+
+Donderdag 24 december: <span class="field">[TIJD, of dicht]</span>
+Vrijdag 25 december: dicht
+Zaterdag 26 december: dicht
+Maandag 28 december t/m woensdag 30 december: <span class="field">[TIJDEN, of dicht]</span>
+Donderdag 31 december: <span class="field">[TIJD, of dicht]</span>
+Vrijdag 1 januari: dicht
+Weer open volgens rooster: <span class="field">[EERSTE OPEN DAG]</span>
+
+Voor klachten die niet kunnen wachten:
+<span class="field">[WAARNEMING]</span>
+
+Afspraak maken vanaf <span class="field">[EERSTE OPEN DAG]</span>: <span class="field">[TELEFOON / LINK]</span></div>
+      <p class="hint">Zet het waarnemings- of spoednummer ook op het antwoordapparaat en op Google. Een korte WhatsApp-versie kan zo: “Van 25 dec t/m 1 jan zijn we dicht. Weer open op <span class="field">[DATUM]</span>. Voor spoed: <span class="field">[WAARNEMING]</span>.”</p>
+      <h2>9. Acht startberichten voor januari</h2>
+      <p class="soft">Gebruik er een paar, niet allemaal in dezelfde week. Houd de toon zakelijk-vriendelijk, zonder medische beloftes of voornemens over ‘een nieuw lichaam’.</p>
+      <ol>
+        <li><div class="card">De praktijk is weer open. Afspraak maken kan weer via <span class="field">[TELEFOON / LINK]</span>.</div></li>
+        <li><div class="card">Welkom terug. We beginnen het jaar weer volgens het gewone rooster.</div></li>
+        <li><div class="card">Een verwijzing of een vervolgafspraak voor januari? Neem gerust contact op, dan kijken we wat er past.</div></li>
+        <li><div class="card">De eerste week is vaak nog wat rustiger. Fijn als je graag een rustig moment in de wachtkamer hebt.</div></li>
+        <li><div class="card">Oefeningen van het thuisprogramma kun je gewoon blijven doen, in het tempo dat je kent. Twijfel je, wacht dan tot je volgende afspraak of bel even.</div></li>
+        <li><div class="card">Nieuwe cliënten zijn welkom. De snelste weg is even bellen of het afspraakformulier op de website.</div></li>
+        <li><div class="card">Heeft u in de feestdagen een bericht ingesproken? We luisteren de voicemail vandaag terug en bellen zo nodig na.</div></li>
+        <li><div class="card">Was u tevreden over uw laatste bezoek en wilt u dat delen? Een korte Google-review, zonder medische details, helpt anderen de praktijk te vinden. Alleen als het goed voelt.</div></li>
+      </ol>
+      <h2>Verzendchecklist</h2>
+      <ul>
+        <li>Eindejaarsgroet verstuurd tussen 15 en 22 december, zonder medische details of namen van andere cliënten.</li>
+        <li>Openingstijden én waarneming gezet op Google, de website, de voicemail en eventueel de praktijkdeur.</li>
+        <li>Nieuwjaarswens klaargezet of verstuurd op 1 januari.</li>
+        <li>Reviewverzoek alleen naar recente, tevreden cliënten, nooit gekoppeld aan de behandeling zelf, en zonder te vragen om medische informatie in de review.</li>
+        <li>Geen groepsberichten naar cliënten, en geen foto’s of verhalen waar iemand herkenbaar is zonder toestemming.</li>
+        <li>Controleer of het bericht past bij de beroepscode en het privacybeleid van de praktijk voordat het de deur uitgaat.</li>
+      </ul>
+      <footer class="colophon">
+        Wenswerk · Wenspakket Fysio- en zorgpraktijk · voorbeelddocument.<br>
+        Teksten zijn templates. Je past ze zelf aan. Dit is geen medisch of juridisch advies, en geen garantie op afspraken of reviews.<br>
+        © 2026 Wenswerk. Ter inzage bij de landingspagina.
+      </footer>
+    </div>
+  </article>
+</body>
+</html>

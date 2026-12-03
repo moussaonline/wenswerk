@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wenspakket Horeca — voorbeeld van wat je ontvangt</title>
+  <style>
+    @font-face {
+      font-family: "Fraunces";
+      src: url("../fonts/Fraunces-Variable.ttf") format("truetype");
+      font-weight: 100 900;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Fraunces";
+      src: url("../fonts/Fraunces-Italic-Variable.ttf") format("truetype");
+      font-weight: 100 900;
+      font-style: italic;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Newsreader";
+      src: url("../fonts/Newsreader-Variable.ttf") format("truetype");
+      font-weight: 200 800;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Newsreader";
+      src: url("../fonts/Newsreader-Italic-Variable.ttf") format("truetype");
+      font-weight: 200 800;
+      font-style: italic;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Geist";
+      src: url("../fonts/Geist-Variable.ttf") format("truetype");
+      font-weight: 100 900;
+      font-style: normal;
+      font-display: swap;
+    }
+    :root {
+      --paper: #F6F1E8;
+      --sheet: #FFFcf7;
+      --ink: #1A1814;
+      --soft: #4F4A41;
+      --muted: #7A7468;
+      --green: #1C3D32;
+      --green-deep: #10261F;
+      --copper: #A97848;
+      --rule: #D6CDBD;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #e4ddd0;
+      color: var(--ink);
+      font-family: "Newsreader", "Times New Roman", serif;
+      font-size: 1.05rem;
+      line-height: 1.6;
+    }
+    .page {
+      width: min(820px, calc(100% - 1.5rem));
+      margin: 1.4rem auto 3rem;
+      background: var(--sheet);
+      border: 1px solid #d8d0c2;
+      box-shadow: 0 12px 40px rgba(26,24,20,0.08);
+    }
+    .bar {
+      background: var(--green-deep);
+      color: #E9E3D6;
+      font-family: "Geist", system-ui, sans-serif;
+      font-size: 0.78rem;
+      padding: 0.7rem 1.6rem;
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+    .bar a { color: #D4B48A; }
+    .inner { padding: 2.4rem 2.5rem 3rem; }
+    .kicker {
+      font-family: "Geist", sans-serif;
+      font-size: 0.72rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--copper);
+      margin-bottom: 0.7rem;
+    }
+    h1 {
+      font-family: "Fraunces", Georgia, serif;
+      font-weight: 520;
+      font-size: 2.4rem;
+      letter-spacing: -0.03em;
+      line-height: 1.12;
+      color: var(--green-deep);
+      margin-bottom: 0.7rem;
+    }
+    h1 em { font-style: italic; font-weight: 480; }
+    .lede { color: var(--soft); margin-bottom: 1.4rem; max-width: 38rem; }
+    h2 {
+      font-family: "Fraunces", Georgia, serif;
+      font-weight: 520;
+      font-size: 1.45rem;
+      color: var(--green-deep);
+      margin: 2.1rem 0 0.55rem;
+      padding-top: 1.3rem;
+      border-top: 1px solid var(--rule);
+    }
+    h3 {
+      font-family: "Geist", sans-serif;
+      font-size: 0.84rem;
+      font-weight: 650;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--copper);
+      margin: 1.15rem 0 0.4rem;
+    }
+    p, li { color: var(--ink); }
+    .soft { color: var(--soft); }
+    ul, ol { padding-left: 1.2rem; margin: 0.3rem 0 0.8rem; }
+    li + li { margin-top: 0.25rem; }
+    .card {
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      border-radius: 0.9rem;
+      padding: 1rem 1.15rem;
+      margin: 0.55rem 0 0.9rem;
+      white-space: pre-wrap;
+      font-size: 1.02rem;
+      line-height: 1.55;
+    }
+    .hint {
+      font-family: "Geist", sans-serif;
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-bottom: 0.8rem;
+    }
+    .field { color: var(--green); font-weight: 600; font-family: "Geist", sans-serif; font-size: 0.95em; }
+    .toc { columns: 2; gap: 1.5rem; margin: 0.6rem 0 0.4rem; }
+    .toc li { break-inside: avoid; }
+    footer.colophon {
+      margin-top: 2.4rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--rule);
+      font-family: "Geist", sans-serif;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+    @page { size: A4; margin: 12mm; }
+    @media print {
+      body { background: white; }
+      .page { box-shadow: none; border: 0; width: auto; margin: 0; }
+      .bar { display: none; }
+      .card, ol, ul { break-inside: avoid; }
+      h2 { break-after: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <article class="page">
+    <div class="bar">
+      <span>Wenswerk · voorbeeld van wat de klant ontvangt</span>
+      <a href="../index.html">Terug naar de landingspagina</a>
+    </div>
+    <div class="inner">
+      <p class="kicker">Branchepakket · Horeca (lunchroom, café, restaurant)</p>
+      <h1>Wenspakket <em>Horeca</em></h1>
+      <p class="lede">Kant-en-klare eindejaars- en nieuwjaarsteksten voor je lunchroom, café of restaurant. Vul de velden in het groen in, pas aan wat niet als jouw zaak klinkt, en verstuur. Dit is een volledig pakket, hetzelfde type document dat een klant na betaling krijgt.</p>
+      <p class="hint">Invulvelden staan in het groen, zoals <span class="field">[ZAAK]</span>. In het uitgewerkte voorbeeld hieronder gebruiken we de fictieve Lunchroom Hartje. Die zaak bestaat niet; de teksten zijn alleen bedoeld om de toon te laten zien.</p>
+      <h2>Hoe je dit gebruikt</h2>
+      <ol>
+        <li>Kies per kanaal één versie (kort of iets langer). Stuur niet alles tegelijk naar dezelfde gasten.</li>
+        <li>Vul <span class="field">[ZAAK]</span>, <span class="field">[AFZENDER]</span>, <span class="field">[OPENINGSTIJDEN]</span> en eventueel de voornaam in. Schrap reserveringszinnen als je geen reserveringen aanneemt.</li>
+        <li>Lees de tekst hardop. Schrap een zin als die te wervend of te stijf klinkt.</li>
+        <li>Stuur het eindejaarsbericht het liefst tussen 15 en 22 december, en zet de openingstijden ook op de deur. De nieuwjaarswens op 1 januari. Het reviewverzoek in de eerste week van januari, niet bij de rekening van het kerstdiner.</li>
+      </ol>
+      <p class="soft">Je mag deze teksten gebruiken voor je eigen horecazaak. Je mag ze niet doorverkopen of als eigen templates aanbieden.</p>
+      <h2>Inhoud</h2>
+      <ol class="toc">
+        <li>WhatsApp — kort en iets langer</li>
+        <li>E-mail, met onderwerpregel</li>
+        <li>Instagram- of Facebookbericht</li>
+        <li>Drie story-teksten</li>
+        <li>Nieuwjaarswens</li>
+        <li>Reviewverzoek (eerste week januari)</li>
+        <li>Kaartje, cadeaubon en deur- of etalagetekst</li>
+        <li>Openingstijden-bericht</li>
+        <li>Acht startberichten voor januari</li>
+        <li>Verzendchecklist</li>
+      </ol>
+      <h2>1. WhatsApp</h2>
+      <h3>Korte versie</h3>
+      <div class="card">Hoi <span class="field">[VOORNAAM]</span>,
+
+Dankjewel dat je dit jaar bij ons aan tafel zat — voor een lunch, een kop koffie, of een avond over. We wensen je fijne dagen, en hopen je in het nieuwe jaar weer te zien.
+
+<span class="field">[OPENINGSTIJDEN]</span>
+
+Groet,
+<span class="field">[AFZENDER]</span> en het team van <span class="field">[ZAAK]</span></div>
+      <h3>Iets langere versie</h3>
+      <div class="card">Hoi <span class="field">[VOORNAAM]</span>,
+
+Voor de keuken een paar dagen stiller wordt, wilden we je nog even bedanken. Fijn dat je <span class="field">[ZAAK]</span> dit jaar weer wist te vinden — als vaste gast, of voor het eerst. We hopen dat je de komende dagen goed eet, goed rust, en nergens hoeft te haasten.
+
+<span class="field">[OPENINGSTIJDEN]</span>
+Reserveren voor na de feestdagen kan via <span class="field">[TELEFOON / LINK]</span>.
+
+Een heel goed nieuw jaar, en tot zo.
+<span class="field">[AFZENDER]</span></div>
+      <h3>Uitgewerkt voorbeeld</h3>
+      <div class="card">Hoi Iris,
+
+Dankjewel dat je dit jaar bij ons aan tafel zat — voor een lunch, een kop koffie, of een avond over. We wensen je fijne dagen, en hopen je in het nieuwe jaar weer te zien.
+
+24 december zijn we open tot 16.00 uur. 25 december en 1 januari zijn we dicht. 26 december zijn we gewoon open. 31 december sluiten we om 18.00 uur.
+
+Groet,
+Bram en het team van Lunchroom Hartje</div>
+      <h2>2. E-mail</h2>
+      <h3>Onderwerpregels (kies er één)</h3>
+      <ul>
+        <li>Fijne dagen — en wanneer de koffie weer klaarstaat</li>
+        <li>Onze tijden rond kerst en oud en nieuw</li>
+        <li>Dankjewel dat je dit jaar aan tafel zat</li>
+      </ul>
+      <h3>Warme versie</h3>
+      <div class="card">Beste <span class="field">[VOORNAAM]</span>,
+
+Een korte groet nu het jaar bijna om is. Dankjewel dat je dit jaar bij <span class="field">[ZAAK]</span> was. Of je nu kwam voor de lunch, een taart bij de koffie, of een avondje blijven hangen: we vinden het fijn dat je voor ons koos.
+
+Rond de feestdagen hanteren we andere tijden. Die staan hieronder, en ook op de deur. We hopen je in 2027 weer aan tafel te hebben.
+
+<span class="field">[OPENINGSTIJDEN]</span>
+
+Fijne dagen, eet smakelijk, en tot zo.
+<span class="field">[AFZENDER]</span> en het team van <span class="field">[ZAAK]</span></div>
+      <h3>Iets zakelijker versie</h3>
+      <div class="card">Beste <span class="field">[VOORNAAM]</span>,
+
+Namens <span class="field">[ZAAK]</span> danken we u voor uw bezoek dit jaar. We wensen u prettige feestdagen en een goed begin van 2027.
+
+Onze openingstijden rond kerst en oud en nieuw:
+<span class="field">[OPENINGSTIJDEN]</span>
+
+Reserveren of een cadeaubon bestellen kan via <span class="field">[TELEFOON / LINK]</span>.
+
+Met vriendelijke groet,
+<span class="field">[AFZENDER]</span>
+<span class="field">[ZAAK]</span></div>
+      <h2>3. Instagram- of Facebookbericht</h2>
+      <div class="card">Dank aan iedereen die dit jaar bij ons aan tafel zat, bleef hangen aan de bar, of alleen even binnenliep voor koffie. Dat maakt de zaak vol.
+
+De keuken neemt een paar momenten rust. Daarna zetten we de stoelen weer recht en de machine weer aan.
+
+<span class="field">[OPENINGSTIJDEN, kort]</span>
+
+Fijne dagen, van het team van <span class="field">[ZAAK]</span>.</div>
+      <p class="hint">Tag geen gasten op foto’s zonder hun toestemming, ook niet ‘voor de sfeer’. Hashtags zijn niet nodig.</p>
+      <h2>4. Drie story-teksten</h2>
+      <p class="hint">Eén zin per scherm. Een foto van een gedekte tafel, de gevel of een bord van de dag werkt beter dan een drukke zaak met herkenbare gasten.</p>
+      <h3>Story 1 — bedankje</h3>
+      <div class="card">Dankjewel dat je dit jaar kwam.
+Fijne dagen, en tot zo.</div>
+      <h3>Story 2 — openingstijden</h3>
+      <div class="card">Rond de feestdagen
+<span class="field">[KORTE TIJDEN]</span>
+Reserveren: <span class="field">[LINK OF TELEFOON]</span></div>
+      <h3>Story 3 — nieuwjaarswens</h3>
+      <div class="card">Een goed nieuw jaar.
+De koffie staat weer klaar.</div>
+      <h2>5. Nieuwjaarswens (1 januari)</h2>
+      <div class="card">Beste <span class="field">[VOORNAAM]</span>,
+
+Een heel goed 2027. We hopen dat het jaar rustig begint, en dat we je snel weer iets mogen voorzetten.
+
+We zijn weer open vanaf <span class="field">[EERSTE OPEN DAG]</span>. Tot dan — of tot zo.
+
+Groet,
+<span class="field">[AFZENDER]</span> · <span class="field">[ZAAK]</span></div>
+      <h2>6. Reviewverzoek — eerste week van januari</h2>
+      <p class="soft">Stuur dit niet bij de rekening en niet in hetzelfde bericht als de eindejaarsgroet. Wacht tot je weer in het gewone ritme zit, en stuur het alleen naar gasten die onlangs tevreden waren.</p>
+      <div class="card">Hoi <span class="field">[VOORNAAM]</span>,
+
+Fijn dat je onlangs weer bij ons was. Als je een moment hebt: een korte review op Google helpt andere mensen om ons te vinden. Alleen als het goed voelt, natuurlijk.
+
+Je doet het hier: <span class="field">[GOOGLE-REVIEWLINK]</span>
+
+Dankjewel, en tot een volgende keer.
+<span class="field">[AFZENDER]</span> · <span class="field">[ZAAK]</span></div>
+      <h2>7. Kaartje, cadeaubon en deur- of etalagetekst</h2>
+      <h3>Kort kaarttekstje</h3>
+      <div class="card">Fijne dagen, eet smakelijk, en tot in het nieuwe jaar.
+Het team van <span class="field">[ZAAK]</span></div>
+      <h3>Cadeaubon-wens</h3>
+      <div class="card">Een bezoek aan <span class="field">[ZAAK]</span>, cadeau van <span class="field">[GEVER]</span>.
+Geldig voor <span class="field">[LUNCH / DINER / BEDRAG]</span>, in te plannen wanneer het jou uitkomt.</div>
+      <h3>Tekst voor op de deur of in de etalage</h3>
+      <div class="card">Fijne feestdagen.
+<span class="field">[OPENINGSTIJDEN]</span>
+Reserveren: <span class="field">[TELEFOON]</span>
+Tot snel, team <span class="field">[ZAAK]</span></div>
+
+      <h2>8. Openingstijden-bericht (invullen)</h2>
+      <div class="card">Rond de feestdagen zijn we als volgt open:
+
+Donderdag 24 december: <span class="field">[BIJVOORBEELD tot 16.00 / of kerstavond-menu]</span>
+Vrijdag 25 december: <span class="field">[dicht, of open voor kerstdiner vanaf ...]</span>
+Zaterdag 26 december: <span class="field">[open / dicht / alleen lunch]</span>
+Maandag 28 t/m woensdag 30 december: <span class="field">[GEWONE TIJDEN, of aangepast]</span>
+Donderdag 31 december: <span class="field">[BIJVOORBEELD tot 18.00, of oudjaarsavond-menu]</span>
+Vrijdag 1 januari: <span class="field">[dicht, of brunch vanaf ...]</span>
+Weer volgens het gewone rooster: <span class="field">[DATUM]</span>
+
+Reserveren of afhalen: <span class="field">[TELEFOON / LINK]</span></div>
+      <p class="hint">In de horeca verschillen deze dagen sterk per zaak. Vul eerlijk in wat klopt, ook als je 26 december gewoon open bent. Een korte WhatsApp-versie kan zo: “24 dec open tot 16.00. 25 dec en 1 jan dicht. 26 dec gewoon open. 31 dec tot 18.00.”</p>
+      <h2>9. Acht startberichten voor januari</h2>
+      <p class="soft">Gebruik er een paar, niet allemaal in dezelfde week. Bedoeld voor Instagram, Facebook of een bericht aan je stamgasten.</p>
+      <ol>
+        <li><div class="card">We zijn weer open. De koffie staat klaar, de stoelen ook. Welkom terug.</div></li>
+        <li><div class="card">Een cadeaubon gekregen? Graag. Kom langs of reserveer even, dan zetten we er iets leuks voor je klaar.</div></li>
+        <li><div class="card">Na een week koken thuis is een lunch buitenshuis soms precies goed. We hebben deze week nog plek.</div></li>
+        <li><div class="card">De kaart van januari hangt. Een paar oude bekenden, een paar nieuwe dingen. Kom gerust kijken.</div></li>
+        <li><div class="card">De eerste werkweken zijn bij ons overdag vaak wat rustiger. Fijn als je liever geen wachtlijst hebt.</div></li>
+        <li><div class="card">Zin in een borrel in het nieuwe jaar? Reserveer een tafel via <span class="field">[TELEFOON / LINK]</span>.</div></li>
+        <li><div class="card">Bedankt dat je ons ook in de drukke decemberdagen wist te vinden. Vanaf nu weer in het gewone ritme.</div></li>
+        <li><div class="card">Was je tevreden over je laatste bezoek? Een korte Google-review helpt anderen ons te vinden. Link in bio, alleen als het goed voelt.</div></li>
+      </ol>
+      <h2>Verzendchecklist</h2>
+      <ul>
+        <li>Eindejaarsgroet verstuurd tussen 15 en 22 december (nieuwsbrief, WhatsApp of beide, als gasten dat van je gewend zijn).</li>
+        <li>Openingstijden op de deur, op Google, op Instagram en op de voicemail gezet — inclusief 24 december, 26 december en 31 december, die per zaak verschillen.</li>
+        <li>Nieuwjaarswens klaargezet of verstuurd op 1 januari.</li>
+        <li>Reviewverzoek alleen naar recente, tevreden gasten, niet bij de rekening en niet tijdens een drukke dienst.</li>
+        <li>Geen foto’s van gasten plaatsen of taggen zonder toestemming.</li>
+        <li>Als je een feestdagenmenu of reserveringslijst hebt: in het bericht alleen beloven wat je ook waar kunt maken.</li>
+      </ul>
+      <footer class="colophon">
+        Wenswerk · Wenspakket Horeca · voorbeelddocument.<br>
+        Teksten zijn templates. Je past ze zelf aan. Dit is geen juridisch advies en geen garantie op reserveringen of reviews.<br>
+        © 2026 Wenswerk. Ter inzage bij de landingspagina.
+      </footer>
+    </div>
+  </article>
+</body>
+</html>

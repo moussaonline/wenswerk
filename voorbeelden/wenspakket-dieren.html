@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wenspakket Dierenarts & groomer — voorbeeld van wat je ontvangt</title>
+  <style>
+    @font-face {
+      font-family: "Fraunces";
+      src: url("../fonts/Fraunces-Variable.ttf") format("truetype");
+      font-weight: 100 900;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Fraunces";
+      src: url("../fonts/Fraunces-Italic-Variable.ttf") format("truetype");
+      font-weight: 100 900;
+      font-style: italic;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Newsreader";
+      src: url("../fonts/Newsreader-Variable.ttf") format("truetype");
+      font-weight: 200 800;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Newsreader";
+      src: url("../fonts/Newsreader-Italic-Variable.ttf") format("truetype");
+      font-weight: 200 800;
+      font-style: italic;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Geist";
+      src: url("../fonts/Geist-Variable.ttf") format("truetype");
+      font-weight: 100 900;
+      font-style: normal;
+      font-display: swap;
+    }
+    :root {
+      --paper: #F6F1E8;
+      --sheet: #FFFcf7;
+      --ink: #1A1814;
+      --soft: #4F4A41;
+      --muted: #7A7468;
+      --green: #1C3D32;
+      --green-deep: #10261F;
+      --copper: #A97848;
+      --rule: #D6CDBD;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #e4ddd0;
+      color: var(--ink);
+      font-family: "Newsreader", "Times New Roman", serif;
+      font-size: 1.05rem;
+      line-height: 1.6;
+    }
+    .page {
+      width: min(820px, calc(100% - 1.5rem));
+      margin: 1.4rem auto 3rem;
+      background: var(--sheet);
+      border: 1px solid #d8d0c2;
+      box-shadow: 0 12px 40px rgba(26,24,20,0.08);
+    }
+    .bar {
+      background: var(--green-deep);
+      color: #E9E3D6;
+      font-family: "Geist", system-ui, sans-serif;
+      font-size: 0.78rem;
+      padding: 0.7rem 1.6rem;
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+    .bar a { color: #D4B48A; }
+    .inner { padding: 2.4rem 2.5rem 3rem; }
+    .kicker {
+      font-family: "Geist", sans-serif;
+      font-size: 0.72rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--copper);
+      margin-bottom: 0.7rem;
+    }
+    h1 {
+      font-family: "Fraunces", Georgia, serif;
+      font-weight: 520;
+      font-size: 2.4rem;
+      letter-spacing: -0.03em;
+      line-height: 1.12;
+      color: var(--green-deep);
+      margin-bottom: 0.7rem;
+    }
+    h1 em { font-style: italic; font-weight: 480; }
+    .lede { color: var(--soft); margin-bottom: 1.4rem; max-width: 38rem; }
+    h2 {
+      font-family: "Fraunces", Georgia, serif;
+      font-weight: 520;
+      font-size: 1.45rem;
+      color: var(--green-deep);
+      margin: 2.1rem 0 0.55rem;
+      padding-top: 1.3rem;
+      border-top: 1px solid var(--rule);
+    }
+    h3 {
+      font-family: "Geist", sans-serif;
+      font-size: 0.84rem;
+      font-weight: 650;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--copper);
+      margin: 1.15rem 0 0.4rem;
+    }
+    p, li { color: var(--ink); }
+    .soft { color: var(--soft); }
+    ul, ol { padding-left: 1.2rem; margin: 0.3rem 0 0.8rem; }
+    li + li { margin-top: 0.25rem; }
+    .card {
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      border-radius: 0.9rem;
+      padding: 1rem 1.15rem;
+      margin: 0.55rem 0 0.9rem;
+      white-space: pre-wrap;
+      font-size: 1.02rem;
+      line-height: 1.55;
+    }
+    .hint {
+      font-family: "Geist", sans-serif;
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-bottom: 0.8rem;
+    }
+    .field { color: var(--green); font-weight: 600; font-family: "Geist", sans-serif; font-size: 0.95em; }
+    .toc { columns: 2; gap: 1.5rem; margin: 0.6rem 0 0.4rem; }
+    .toc li { break-inside: avoid; }
+    footer.colophon {
+      margin-top: 2.4rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--rule);
+      font-family: "Geist", sans-serif;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+    @page { size: A4; margin: 12mm; }
+    @media print {
+      body { background: white; }
+      .page { box-shadow: none; border: 0; width: auto; margin: 0; }
+      .bar { display: none; }
+      .card, ol, ul { break-inside: avoid; }
+      h2 { break-after: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <article class="page">
+    <div class="bar">
+      <span>Wenswerk · voorbeeld van wat de klant ontvangt</span>
+      <a href="../index.html">Terug naar de landingspagina</a>
+    </div>
+    <div class="inner">
+      <p class="kicker">Branchepakket · Dierenartsen, kynologen &amp; groomers</p>
+      <h1>Wenspakket <em>Dieren</em></h1>
+      <p class="lede">Kant-en-klare eindejaars- en nieuwjaarsteksten voor je dierenpraktijk, trimzaak of groomingstudio. Vul de velden in het groen in, pas aan wat niet als jouw zaak klinkt, en verstuur. Dit is een volledig pakket, hetzelfde type document dat een klant na betaling krijgt.</p>
+      <p class="hint">Invulvelden staan in het groen, zoals <span class="field">[ZAAK]</span>. In het uitgewerkte voorbeeld hieronder gebruiken we de fictieve Dierenpraktijk Elzenhof. Die praktijk bestaat niet; de teksten zijn alleen bedoeld om de toon te laten zien. Run je een trimzaak, vervang dan praktijkwoorden door je eigen zaaknaam en laat het spoednummer weg of vervang het door een verwijzing naar een dienstdoende dierenarts.</p>
+      <h2>Hoe je dit gebruikt</h2>
+      <ol>
+        <li>Kies per kanaal één versie (kort of iets langer). Stuur niet alles tegelijk naar dezelfde baasjes.</li>
+        <li>Vul <span class="field">[ZAAK]</span>, <span class="field">[AFZENDER]</span>, <span class="field">[OPENINGSTIJDEN]</span> en bij een praktijk ook <span class="field">[SPOEDNUMMER]</span> in. <span class="field">[DIERNAAM]</span> mag je weglaten of per baasje invullen.</li>
+        <li>Lees de tekst hardop. Vermeld geen diagnoses of behandelingen van individuele dieren.</li>
+        <li>Stuur het eindejaarsbericht het liefst tussen 15 en 22 december, met spoedinformatie als je een praktijk runt. De nieuwjaarswens op 1 januari. Het reviewverzoek in de eerste week van januari, niet na een verdrietig consult.</li>
+      </ol>
+      <p class="soft">Je mag deze teksten gebruiken voor je eigen praktijk of trimzaak. Je mag ze niet doorverkopen of als eigen templates aanbieden. Dit is geen veterinair of juridisch advies.</p>
+      <h2>Inhoud</h2>
+      <ol class="toc">
+        <li>WhatsApp — kort en iets langer</li>
+        <li>E-mail, met onderwerpregel</li>
+        <li>Instagram- of Facebookbericht</li>
+        <li>Drie story-teksten</li>
+        <li>Nieuwjaarswens</li>
+        <li>Reviewverzoek (eerste week januari)</li>
+        <li>Kaartje, cadeaubon en deurbriefje</li>
+        <li>Openingstijden-bericht</li>
+        <li>Acht startberichten voor januari</li>
+        <li>Verzendchecklist</li>
+      </ol>
+      <h2>1. WhatsApp</h2>
+      <h3>Korte versie</h3>
+      <div class="card">Hoi <span class="field">[VOORNAAM]</span>,
+
+Namens ons een groet voor de feestdagen. Dankjewel dat we dit jaar voor <span class="field">[DIERNAAM / je dier]</span> mochten zorgen. We wensen jullie rustige dagen thuis.
+
+<span class="field">[OPENINGSTIJDEN]</span>
+Voor spoed in de sluitingsdagen: <span class="field">[SPOEDNUMMER / DIENSTDOENDE]</span>
+
+Hartelijke groet,
+<span class="field">[AFZENDER]</span> · <span class="field">[ZAAK]</span></div>
+      <h3>Iets langere versie</h3>
+      <div class="card">Hoi <span class="field">[VOORNAAM]</span>,
+
+Voor we een paar dagen de deur dichter doen, wilden we je nog even bedanken. Fijn dat je dit jaar met <span class="field">[DIERNAAM / je dier]</span> bij <span class="field">[ZAAK]</span> kwam — voor een controle, een behandeling, of een trimbeurt. We hopen dat jullie de komende dagen rustig thuis zijn.
+
+<span class="field">[OPENINGSTIJDEN]</span>
+Is er iets dat niet kan wachten: <span class="field">[SPOEDNUMMER / DIENSTDOENDE]</span>.
+
+Een goed nieuw jaar voor jullie allebei.
+<span class="field">[AFZENDER]</span></div>
+      <h3>Uitgewerkt voorbeeld</h3>
+      <div class="card">Hoi Joris,
+
+Namens ons een groet voor de feestdagen. Dankjewel dat we dit jaar voor Juul mochten zorgen. We wensen jullie rustige dagen thuis.
+
+Van 25 december t/m 1 januari is de praktijk dicht, behalve voor spoed. Maandag 4 januari zijn we weer gewoon open.
+Voor spoed: dienstdoende dierenarts via 0XX - XXX XX XX (ook op het antwoordapparaat).
+
+Hartelijke groet,
+Sophie · Dierenpraktijk Elzenhof</div>
+      <h2>2. E-mail</h2>
+      <h3>Onderwerpregels (kies er één)</h3>
+      <ul>
+        <li>Fijne dagen voor u en uw dier — en ons spoednummer</li>
+        <li>Openingstijden en waarneming rond de feestdagen</li>
+        <li>Dankjewel dat we voor jullie mochten zorgen</li>
+      </ul>
+      <h3>Warme versie</h3>
+      <div class="card">Beste <span class="field">[VOORNAAM]</span>,
+
+Een korte groet nu het jaar bijna om is. Dankjewel dat we dit jaar voor <span class="field">[DIERNAAM / je dier]</span> mochten zorgen. We wensen jullie rustige feestdagen en een zacht begin van 2027.
+
+Rond de jaarwisseling wijken onze tijden af. Die staan hieronder. Voor dingen die niet kunnen wachten, staat ook het spoednummer erbij.
+
+<span class="field">[OPENINGSTIJDEN]</span>
+Spoed / dienstdoende: <span class="field">[SPOEDNUMMER]</span>
+
+Hartelijke groet,
+<span class="field">[AFZENDER]</span> en het team van <span class="field">[ZAAK]</span></div>
+      <h3>Iets zakelijker versie</h3>
+      <div class="card">Geachte <span class="field">[VOORNAAM]</span>,
+
+Namens <span class="field">[ZAAK]</span> danken wij u voor het vertrouwen in het afgelopen jaar. Wij wensen u en uw dier prettige feestdagen en een goed 2027.
+
+Onze openingstijden rond kerst en oud en nieuw:
+<span class="field">[OPENINGSTIJDEN]</span>
+Voor spoedgevallen: <span class="field">[SPOEDNUMMER]</span>
+
+Vanaf <span class="field">[EERSTE OPEN DAG]</span> zijn wij weer volgens het gewone spreekuur bereikbaar. Afspraak maken kan via <span class="field">[TELEFOON / LINK]</span>.
+
+Met vriendelijke groet,
+<span class="field">[AFZENDER]</span>
+<span class="field">[ZAAK]</span></div>
+      <h2>3. Instagram- of Facebookbericht</h2>
+      <div class="card">Dank aan alle baasjes — en hun honden, katten en andere huisgenoten — die dit jaar bij ons langskwamen. Fijn dat we voor ze mochten zorgen.
+
+We zijn een paar dagen beperkt of niet open. Voor spoed staat het nummer in bio en op het antwoordapparaat.
+
+<span class="field">[OPENINGSTIJDEN, kort]</span>
+Spoed: <span class="field">[SPOEDNUMMER, kort]</span>
+
+Rustige dagen, van het team van <span class="field">[ZAAK]</span>.</div>
+      <p class="hint">Zet geen dieren of baasjes op de foto zonder toestemming, en deel geen ziekteverhalen. Bij een trimzaak kun je de spoedregel vervangen door een verwijzing naar de dienstdoende dierenarts.</p>
+      <h2>4. Drie story-teksten</h2>
+      <p class="hint">Eén zin per scherm. Een rustige foto van de wachtkamer, de gevel of een leeg spreekuur, geen patiënt.</p>
+      <h3>Story 1 — bedankje</h3>
+      <div class="card">Dankjewel dat we voor jullie mochten zorgen.
+Rustige dagen, voor jou en je dier.</div>
+      <h3>Story 2 — openingstijden</h3>
+      <div class="card">Feestdagen
+<span class="field">[KORTE TIJDEN]</span>
+Spoed: <span class="field">[SPOEDNUMMER]</span>
+Weer open: <span class="field">[DATUM]</span></div>
+      <h3>Story 3 — nieuwjaarswens</h3>
+      <div class="card">Een goed nieuw jaar.
+Voor jullie allebei. We zijn er weer.</div>
+      <h2>5. Nieuwjaarswens (1 januari)</h2>
+      <div class="card">Beste <span class="field">[VOORNAAM]</span>,
+
+Een goed 2027, voor jou en voor <span class="field">[DIERNAAM / je dier]</span>. We hopen dat het jaar rustig begint, en we zijn er weer als jullie ons nodig hebben.
+
+We zijn weer open vanaf <span class="field">[EERSTE OPEN DAG]</span>. Afspraak maken kan via <span class="field">[TELEFOON / LINK]</span>.
+
+Hartelijke groet,
+<span class="field">[AFZENDER]</span> · <span class="field">[ZAAK]</span></div>
+      <h2>6. Reviewverzoek — eerste week van januari</h2>
+      <p class="soft">Stuur dit niet na een moeilijk consult, een overlijden, of in hetzelfde bericht als de eindejaarsgroet. Alleen naar baasjes die onlangs tevreden waren. Vraag nooit om medische details in een review.</p>
+      <div class="card">Hoi <span class="field">[VOORNAAM]</span>,
+
+Als je laatste bezoek naar tevredenheid was en je er een moment voor hebt: een korte Google-review helpt andere baasjes om ons te vinden. Alleen als het goed voelt, en zonder details over de gezondheid van je dier.
+
+Je doet het hier: <span class="field">[GOOGLE-REVIEWLINK]</span>
+
+Dankjewel.
+<span class="field">[AFZENDER]</span> · <span class="field">[ZAAK]</span></div>
+      <h2>7. Kaartje, cadeaubon en deurbriefje</h2>
+      <h3>Kort kaarttekstje</h3>
+      <div class="card">Fijne dagen, voor jou en je dier.
+Het team van <span class="field">[ZAAK]</span></div>
+      <h3>Cadeaubon, vooral passend bij trimmen of een welzijnsconsult</h3>
+      <div class="card">Een afspraak bij <span class="field">[ZAAK]</span>, cadeau van <span class="field">[GEVER]</span>.
+In te plannen in overleg, wanneer het jullie uitkomt.</div>
+      <h3>Briefje op de deur</h3>
+      <div class="card">Fijne feestdagen.
+<span class="field">[OPENINGSTIJDEN]</span>
+Spoed: <span class="field">[SPOEDNUMMER]</span>
+Weer open: <span class="field">[EERSTE OPEN DAG]</span>.
+Team <span class="field">[ZAAK]</span></div>
+
+      <h2>8. Openingstijden-bericht (invullen)</h2>
+      <div class="card">Rond de feestdagen zijn we als volgt bereikbaar:
+
+Donderdag 24 december: <span class="field">[TIJD, of dicht]</span>
+Vrijdag 25 december: dicht / alleen spoed
+Zaterdag 26 december: <span class="field">[dicht / alleen spoed / open]</span>
+Maandag 28 t/m woensdag 30 december: <span class="field">[TIJDEN, of dicht]</span>
+Donderdag 31 december: <span class="field">[TIJD, of dicht]</span>
+Vrijdag 1 januari: dicht / alleen spoed
+Weer volgens rooster: <span class="field">[EERSTE OPEN DAG]</span>
+
+Voor spoed, dag en nacht in de sluitingsdagen:
+<span class="field">[SPOEDNUMMER / DIENSTDOENDE DIERENARTS]</span>
+
+Afspraak maken vanaf <span class="field">[EERSTE OPEN DAG]</span>: <span class="field">[TELEFOON / LINK]</span>
+
+Trimzaak zonder spoeddienst: vervang de spoedregels door “Voor urgente medische vragen neem je contact op met je dierenarts of de dienstdoende praktijk: <span class="field">[NUMMER]</span>.”</div>
+      <p class="hint">Zet het spoednummer ook op het antwoordapparaat, Google en de deur. Een korte WhatsApp-versie kan zo: “Van 25 dec t/m 1 jan is de praktijk dicht, behalve voor spoed. Weer open op <span class="field">[DATUM]</span>. Spoed: <span class="field">[SPOEDNUMMER]</span>.”</p>
+      <h2>9. Acht startberichten voor januari</h2>
+      <p class="soft">Gebruik er een paar, niet allemaal in dezelfde week. Geen medische beloftes, geen druk om een controle ‘voor de zekerheid’ te boeken.</p>
+      <ol>
+        <li><div class="card">We zijn weer open. Afspraak maken kan via <span class="field">[TELEFOON / LINK]</span>. Welkom terug, jullie allebei.</div></li>
+        <li><div class="card">De praktijk draait weer volgens rooster. Spoed gaat natuurlijk altijd voor.</div></li>
+        <li><div class="card">Een cadeaubon voor een trimbeurt of afspraak gekregen? Stuur even een bericht, dan plannen we iets in.</div></li>
+        <li><div class="card">Na een week uitjes en restjes is het bij veel dieren weer even wennen thuis. Twijfel je over iets dringends, bel dan; voor iets dat kan wachten plannen we een gewone afspraak.</div></li>
+        <li><div class="card">De eerste week van januari is vaak nog iets ruimer in te plannen. Handig als je geen haast hebt.</div></li>
+        <li><div class="card">Nat weer, modderige poten: voor een trimbeurt of een wasbeurt kun je weer gewoon inplannen.</div></li>
+        <li><div class="card">Heb je in de sluitingsdagen een bericht ingesproken? We luisteren de voicemail vandaag terug.</div></li>
+        <li><div class="card">Tevreden over je laatste bezoek? Een korte Google-review, zonder medische details, helpt andere baasjes. Alleen als het goed voelt.</div></li>
+      </ol>
+      <h2>Verzendchecklist</h2>
+      <ul>
+        <li>Eindejaarsgroet verstuurd tussen 15 en 22 december, zonder namen van dieren in een groepsbericht en zonder medische details.</li>
+        <li>Openingstijden én spoednummer (of verwijzing naar de dienstdoende dierenarts) gezet op Google, de website, de voicemail en de deur.</li>
+        <li>Nieuwjaarswens klaargezet of verstuurd op 1 januari.</li>
+        <li>Reviewverzoek alleen naar tevreden baasjes, nooit na een verdrietig of moeilijk consult, en zonder te vragen om gezondheidsdetails.</li>
+        <li>Geen foto’s van dieren of baasjes plaatsen zonder toestemming, en geen ziektegeschiedenissen delen.</li>
+        <li>Bij een praktijk: controleer of het spoednummer klopt op de dag dat het bericht de deur uitgaat.</li>
+      </ul>
+      <footer class="colophon">
+        Wenswerk · Wenspakket Dierenarts &amp; groomer · voorbeelddocument.<br>
+        Teksten zijn templates. Je past ze zelf aan. Dit is geen veterinair of juridisch advies, en geen garantie op afspraken of reviews.<br>
+        © 2026 Wenswerk. Ter inzage bij de landingspagina.
+      </footer>
+    </div>
+  </article>
+</body>
+</html>
